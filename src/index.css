@@ -1,0 +1,103 @@
+/* =====================================================================
+   index.css — Home Center MVP
+   ---------------------------------------------------------------------
+   Tailwind directives + the few global rules that don't belong in a
+   component (typography defaults, scroll behaviour, RTL adjustments,
+   editorial-rule helper). Everything else lives in component classes.
+   ===================================================================== */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Jost', system-ui, sans-serif;
+    font-weight: 300;
+  }
+  /* Arabic body register — switched via lang attribute on <html> */
+  html[lang='ar'] body { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+
+  /* Editorial italic in Arabic doesn't exist — we map to weight 600 */
+  html[lang='ar'] em { font-style: normal; font-weight: 600; }
+
+  /* Strip uppercase/letter-spacing from Arabic UI labels — they don't apply */
+  html[lang='ar'] .meta-label {
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    font-family: 'Noto Kufi Arabic', serif;
+    font-weight: 500;
+  }
+}
+
+@layer components {
+  /* Section number eyebrows: "01 · Studio" */
+  .meta-label {
+    @apply text-[0.72rem] tracking-[0.35em] uppercase text-stone-deep font-light;
+  }
+  .meta-number {
+    @apply font-display text-[1.1rem] tracking-[0.1em] text-crimson;
+  }
+
+  /* Editorial display title, the page's loudest voice */
+  .display-title {
+    font-family: 'Italiana', 'Noto Kufi Arabic', serif;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: 0;
+  }
+  html[lang='ar'] .display-title {
+    font-family: 'Noto Kufi Arabic', serif;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+
+  /* Slim horizontal rule used inside legacy lines and dividers */
+  .rule-line {
+    @apply flex-1 h-px bg-stone/30;
+  }
+
+  /* CTA button — crimson-sweep on hover (the brand stamp moment) */
+  .btn-primary {
+    @apply relative overflow-hidden inline-flex items-center gap-3
+           px-9 py-5 border border-ink text-ink text-[0.72rem]
+           tracking-[0.35em] uppercase transition-all duration-500;
+  }
+  .btn-primary::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: #8f1f2d;
+    transform: translateY(101%);
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 0;
+  }
+  .btn-primary:hover { @apply border-crimson text-bone tracking-[0.45em] px-12; }
+  .btn-primary:hover::before { transform: translateY(0); }
+  .btn-primary > * { position: relative; z-index: 1; }
+
+  /* Secondary CTA — outlined, no sweep */
+  .btn-ghost {
+    @apply inline-flex items-center gap-3
+           px-9 py-5 border border-stone text-stone-deep text-[0.72rem]
+           tracking-[0.35em] uppercase transition-all duration-500
+           hover:border-ink hover:text-ink hover:tracking-[0.4em];
+  }
+
+  /* Generic "soft card" — used for room cards, AI option tiles */
+  .card-soft {
+    @apply bg-paper border border-stone/20 transition-all duration-500;
+  }
+
+  /* Subtle thin horizontal scrollbar for the catalogue subcategory row */
+  .hc-scrollx {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(168, 155, 140, 0.5) transparent;
+  }
+  .hc-scrollx::-webkit-scrollbar { height: 4px; }
+  .hc-scrollx::-webkit-scrollbar-track { background: transparent; }
+  .hc-scrollx::-webkit-scrollbar-thumb {
+    background: rgba(168, 155, 140, 0.45);
+    border-radius: 9999px;
+  }
+}

@@ -1,0 +1,8970 @@
+[
+ {
+  "id": "crescent-sofa",
+  "name": "Crescent Curved Sofa",
+  "nameAr": "أريكة كريسنت المنحنية",
+  "category": "sofa",
+  "primitive": "sofa-crescent",
+  "dimensions": {
+   "width": 2.35,
+   "depth": 1.05,
+   "height": 0.78
+  },
+  "price": "from $5,200",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#bcaf9f"
+   },
+   {
+    "id": "ivory",
+    "hex": "#e7dfd2"
+   },
+   {
+    "id": "olive",
+    "hex": "#7a7561"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#3a342d"
+   }
+  ],
+  "image": "/products/crescent-sofa-1.jpg",
+  "gallery": [
+   "/products/crescent-sofa-1.jpg",
+   "/products/crescent-sofa-2.jpg",
+   "/products/crescent-sofa-3.jpg",
+   "/products/crescent-sofa-4.jpg"
+  ],
+  "subcategory": "Sofa Sets",
+  "room": "Living Room",
+  "material": "Bouclé · Brushed-Gold Plinth",
+  "featured": true,
+  "forcePrimitive": true
+ },
+ {
+  "id": "crescent-chair",
+  "name": "Crescent Lounge Chair",
+  "nameAr": "كرسي كريسنت الاسترخاء",
+  "category": "chair",
+  "primitive": "chair-crescent",
+  "dimensions": {
+   "width": 1.04,
+   "depth": 0.96,
+   "height": 0.74
+  },
+  "price": "from $1,950",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#bcaf9f"
+   },
+   {
+    "id": "ivory",
+    "hex": "#e7dfd2"
+   },
+   {
+    "id": "olive",
+    "hex": "#7a7561"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#3a342d"
+   }
+  ],
+  "image": "/products/crescent-chair-1.jpg",
+  "gallery": [
+   "/products/crescent-chair-1.jpg",
+   "/products/crescent-chair-2.jpg",
+   "/products/crescent-chair-3.jpg",
+   "/products/crescent-chair-4.jpg"
+  ],
+  "subcategory": "Accent Chairs",
+  "room": "Living Room",
+  "material": "Bouclé · Brushed-Gold Plinth",
+  "featured": true,
+  "forcePrimitive": true
+ },
+ {
+  "id": "sentinel-sofa",
+  "nameKey": "planner.product.sentinel-sofa.name",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 0.95,
+   "height": 0.82
+  },
+  "material": "Linen · Hardwood Frame",
+  "price": "from $4,800",
+  "modelPath": "/models/sentinel-sofa.glb",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "image": "/products/sentinel-sofa.jpg",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "name": "Sentinel Sofa",
+  "nameAr": "كنبة الحارس",
+  "color": "Ivory",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "veranda-loveseat",
+  "nameKey": "planner.product.veranda-loveseat.name",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 1.6,
+   "depth": 0.9,
+   "height": 0.8
+  },
+  "material": "Bouclé · Brass Feet",
+  "price": "from $3,200",
+  "modelPath": "/models/veranda-loveseat.glb",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "beige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "image": "/products/veranda-loveseat.jpg",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "name": "Veranda Loveseat",
+  "nameAr": "كنبة فيراندا الثنائية",
+  "color": "Ivory",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "atelier-chair",
+  "nameKey": "planner.product.atelier-chair.name",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.72,
+   "depth": 0.72,
+   "height": 0.86
+  },
+  "material": "Solid Oak · Crimson Cushion",
+  "price": "from $1,400",
+  "modelPath": "/models/atelier-chair.glb",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "image": "/products/atelier-chair.jpg",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "name": "Atelier Chair",
+  "nameAr": "كرسي المرسم",
+  "color": "Natural Oak",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "clidor-armchair",
+  "nameKey": "planner.product.clidor-armchair.name",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.85,
+   "depth": 0.85,
+   "height": 0.92
+  },
+  "material": "Velvet · Walnut Frame",
+  "price": "from $2,100",
+  "modelPath": "/models/clidor-armchair.glb",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "image": "/products/clidor-armchair.jpg",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "name": "Clidor Armchair",
+  "nameAr": "كرسي كليدور",
+  "color": "Taupe",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "quietus-table",
+  "nameKey": "planner.product.quietus-table.name",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.2,
+   "depth": 0.65,
+   "height": 0.42
+  },
+  "material": "Travertine · Brushed Brass",
+  "price": "from $2,600",
+  "modelPath": "/models/quietus-table.glb",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "image": "/products/quietus-table.jpg",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "name": "Quietus Coffee Table",
+  "nameAr": "طاولة الهدوء",
+  "color": "Ivory",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "mansour-dining-table",
+  "nameKey": "planner.product.mansour-dining-table.name",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1,
+   "height": 0.75
+  },
+  "material": "Solid Walnut",
+  "price": "from $5,400",
+  "modelPath": "/models/mansour-dining-table.glb",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "image": "/products/mansour-dining-table.jpg",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "name": "Mansour Dining Table",
+  "nameAr": "طاولة المنصور للطعام",
+  "color": "Walnut",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "tigris-bed",
+  "nameKey": "planner.product.tigris-bed.name",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 2,
+   "depth": 2.2,
+   "height": 1.1
+  },
+  "material": "Tufted Linen · Solid Frame",
+  "price": "from $6,800",
+  "modelPath": "/models/tigris-bed.glb",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "image": "/products/tigris-bed.jpg",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "name": "Tigris Bed",
+  "nameAr": "سرير دجلة",
+  "color": "Ivory",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "babylon-cabinet",
+  "nameKey": "planner.product.babylon-cabinet.name",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.8,
+   "depth": 0.48,
+   "height": 0.9
+  },
+  "material": "Walnut Veneer · Brass Pulls",
+  "price": "from $3,900",
+  "modelPath": "/models/babylon-cabinet.glb",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "image": "/products/babylon-cabinet.jpg",
+  "room": "Dining",
+  "subcategory": "Sideboards",
+  "name": "Babylon Sideboard",
+  "nameAr": "بوفيه بابل",
+  "color": "Walnut",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "manara-bookcase",
+  "nameKey": "planner.product.manara-bookcase.name",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.2,
+   "depth": 0.38,
+   "height": 2.1
+  },
+  "material": "Solid Oak · Open Shelving",
+  "price": "from $2,800",
+  "modelPath": "/models/manara-bookcase.glb",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "image": "/products/manara-bookcase.jpg",
+  "room": "Living Room",
+  "subcategory": "Bookcases",
+  "name": "Manara Bookcase",
+  "nameAr": "مكتبة المنارة",
+  "color": "Natural Oak",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "vesper-lantern",
+  "nameKey": "planner.product.vesper-lantern.name",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.45,
+   "depth": 0.45,
+   "height": 1.7
+  },
+  "material": "Brushed Brass · Linen Shade",
+  "price": "from $1,200",
+  "modelPath": "/models/vesper-lantern.glb",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "image": "/products/vesper-lantern.jpg",
+  "room": "Living Room",
+  "subcategory": "Floor Lamps",
+  "name": "Vesper Floor Lantern",
+  "nameAr": "مصباح المغيب الأرضي",
+  "color": "Brass",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "marsh-vase",
+  "nameKey": "planner.product.marsh-vase.name",
+  "category": "decor",
+  "primitive": "decor-vase",
+  "dimensions": {
+   "width": 0.32,
+   "depth": 0.32,
+   "height": 0.55
+  },
+  "material": "Hand-Thrown Ceramic",
+  "price": "from $420",
+  "modelPath": "/models/marsh-vase.glb",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "image": "/products/marsh-vase.jpg",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "name": "Marsh Vase",
+  "nameAr": "مزهرية الأهوار",
+  "color": "Ivory",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "khan-rug",
+  "nameKey": "planner.product.khan-rug.name",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.4,
+   "depth": 1.6,
+   "height": 0.02
+  },
+  "material": "Hand-Knotted Wool",
+  "price": "from $3,400",
+  "modelPath": "/models/khan-rug.glb",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "image": "/products/khan-rug.jpg",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "name": "Khan Rug",
+  "nameAr": "سجادة الخان",
+  "color": "Ivory",
+  "source": "Home Center Signature"
+ },
+ {
+  "id": "tigris-sofa",
+  "name": "Tigris Sofa",
+  "nameAr": "كنبة Tigris",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.09,
+   "depth": 1,
+   "height": 0.79
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $5,900",
+  "image": "/products/tigris-sofa.jpg",
+  "source": "Home Center · HC-LIVI-SOFA-001"
+ },
+ {
+  "id": "euphrates-sofa",
+  "name": "Euphrates Sofa",
+  "nameAr": "كنبة Euphrates",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.56,
+   "depth": 1.01,
+   "height": 0.89
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $6,000",
+  "image": "/products/euphrates-sofa.jpg",
+  "source": "In House · HC-LIVI-SOFA-002"
+ },
+ {
+  "id": "babylon-sofa",
+  "name": "Babylon Sofa",
+  "nameAr": "كنبة Babylon",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.58,
+   "depth": 0.98,
+   "height": 0.81
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $4,650",
+  "image": "/products/babylon-sofa.jpg",
+  "source": "Veranda · HC-LIVI-SOFA-003"
+ },
+ {
+  "id": "nineveh-sofa",
+  "name": "Nineveh Sofa",
+  "nameAr": "كنبة Nineveh",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.57,
+   "depth": 0.93,
+   "height": 0.87
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $5,450",
+  "image": "/products/nineveh-sofa.jpg",
+  "source": "Clidor · HC-LIVI-SOFA-004"
+ },
+ {
+  "id": "uruk-sofa",
+  "name": "Uruk Sofa",
+  "nameAr": "كنبة Uruk",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.19,
+   "depth": 0.93,
+   "height": 0.9
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $3,050",
+  "image": "/products/uruk-sofa.jpg",
+  "source": "Home Center · HC-LIVI-SOFA-005"
+ },
+ {
+  "id": "sumer-sofa",
+  "name": "Sumer Sofa",
+  "nameAr": "كنبة Sumer",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.32,
+   "depth": 1,
+   "height": 0.79
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $5,450",
+  "image": "/products/sumer-sofa.jpg",
+  "source": "In House · HC-LIVI-SOFA-006"
+ },
+ {
+  "id": "assur-sofa",
+  "name": "Assur Sofa",
+  "nameAr": "كنبة Assur",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1.01,
+   "height": 0.78
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $4,300",
+  "image": "/products/assur-sofa.jpg",
+  "source": "Veranda · HC-LIVI-SOFA-007"
+ },
+ {
+  "id": "mosul-sofa",
+  "name": "Mosul Sofa",
+  "nameAr": "كنبة Mosul",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.43,
+   "depth": 0.95,
+   "height": 0.79
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $6,650",
+  "image": "/products/mosul-sofa.jpg",
+  "source": "Clidor · HC-LIVI-SOFA-008"
+ },
+ {
+  "id": "basra-sofa",
+  "name": "Basra Sofa",
+  "nameAr": "كنبة Basra",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.6,
+   "depth": 0.94,
+   "height": 0.83
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $3,800",
+  "image": "/products/basra-sofa.jpg",
+  "source": "Home Center · HC-LIVI-SOFA-009"
+ },
+ {
+  "id": "najaf-sofa",
+  "name": "Najaf Sofa",
+  "nameAr": "كنبة Najaf",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.35,
+   "depth": 0.96,
+   "height": 0.81
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $3,750",
+  "image": "/products/najaf-sofa.jpg",
+  "source": "In House · HC-LIVI-SOFA-010"
+ },
+ {
+  "id": "karbala-sofa",
+  "name": "Karbala Sofa",
+  "nameAr": "كنبة Karbala",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.59,
+   "depth": 1.01,
+   "height": 0.84
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $4,450",
+  "image": "/products/karbala-sofa.jpg",
+  "source": "Veranda · HC-LIVI-SOFA-011"
+ },
+ {
+  "id": "samarra-sofa",
+  "name": "Samarra Sofa",
+  "nameAr": "كنبة Samarra",
+  "room": "Living Room",
+  "subcategory": "Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.13,
+   "depth": 0.96,
+   "height": 0.87
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $3,950",
+  "image": "/products/samarra-sofa.jpg",
+  "source": "Clidor · HC-LIVI-SOFA-012"
+ },
+ {
+  "id": "hatra-sectional",
+  "name": "Hatra Sectional",
+  "nameAr": "ركنة Hatra",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 3.06,
+   "depth": 1.85,
+   "height": 0.81
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $8,600",
+  "image": "/products/hatra-sectional.jpg",
+  "source": "Home Center · HC-LIVI-CORN-001"
+ },
+ {
+  "id": "ctesiphon-sectional",
+  "name": "Ctesiphon Sectional",
+  "nameAr": "ركنة Ctesiphon",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 3.09,
+   "depth": 1.8,
+   "height": 0.8
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $6,800",
+  "image": "/products/ctesiphon-sectional.jpg",
+  "source": "In House · HC-LIVI-CORN-002"
+ },
+ {
+  "id": "zagros-sectional",
+  "name": "Zagros Sectional",
+  "nameAr": "ركنة Zagros",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.94,
+   "depth": 1.79,
+   "height": 0.89
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $4,850",
+  "image": "/products/zagros-sectional.jpg",
+  "source": "Veranda · HC-LIVI-CORN-003"
+ },
+ {
+  "id": "taurus-sectional",
+  "name": "Taurus Sectional",
+  "nameAr": "ركنة Taurus",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 3.15,
+   "depth": 1.62,
+   "height": 0.86
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $8,900",
+  "image": "/products/taurus-sectional.jpg",
+  "source": "Clidor · HC-LIVI-CORN-004"
+ },
+ {
+  "id": "mansour-sectional",
+  "name": "Mansour Sectional",
+  "nameAr": "ركنة Mansour",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.97,
+   "depth": 1.71,
+   "height": 0.82
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $8,400",
+  "image": "/products/mansour-sectional.jpg",
+  "source": "Home Center · HC-LIVI-CORN-005"
+ },
+ {
+  "id": "rusafa-sectional",
+  "name": "Rusafa Sectional",
+  "nameAr": "ركنة Rusafa",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 3.12,
+   "depth": 1.76,
+   "height": 0.81
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $4,500",
+  "image": "/products/rusafa-sectional.jpg",
+  "source": "In House · HC-LIVI-CORN-006"
+ },
+ {
+  "id": "karkh-sectional",
+  "name": "Karkh Sectional",
+  "nameAr": "ركنة Karkh",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 3.28,
+   "depth": 1.58,
+   "height": 0.82
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $5,250",
+  "image": "/products/karkh-sectional.jpg",
+  "source": "Veranda · HC-LIVI-CORN-007"
+ },
+ {
+  "id": "adhamiya-sectional",
+  "name": "Adhamiya Sectional",
+  "nameAr": "ركنة Adhamiya",
+  "room": "Living Room",
+  "subcategory": "Corner Sofas",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 3.18,
+   "depth": 1.77,
+   "height": 0.81
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $8,850",
+  "image": "/products/adhamiya-sectional.jpg",
+  "source": "Clidor · HC-LIVI-CORN-008"
+ },
+ {
+  "id": "kadhimiya-recliner",
+  "name": "Kadhimiya Recliner",
+  "nameAr": "كرسي استرخاء Kadhimiya",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.97,
+   "depth": 1.01,
+   "height": 1.06
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $2,600",
+  "image": "/products/kadhimiya-recliner.jpg",
+  "source": "Home Center · HC-LIVI-RECL-001"
+ },
+ {
+  "id": "sennar-recliner",
+  "name": "Sennar Recliner",
+  "nameAr": "كرسي استرخاء Sennar",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.95,
+   "depth": 0.95,
+   "height": 1.04
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $2,350",
+  "image": "/products/sennar-recliner.jpg",
+  "source": "In House · HC-LIVI-RECL-002"
+ },
+ {
+  "id": "sabkha-recliner",
+  "name": "Sabkha Recliner",
+  "nameAr": "كرسي استرخاء Sabkha",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.98,
+   "depth": 1.04,
+   "height": 1.01
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $3,450",
+  "image": "/products/sabkha-recliner.jpg",
+  "source": "Veranda · HC-LIVI-RECL-003"
+ },
+ {
+  "id": "ahwar-recliner",
+  "name": "Ahwar Recliner",
+  "nameAr": "كرسي استرخاء Ahwar",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.95,
+   "depth": 0.97,
+   "height": 1.05
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $2,750",
+  "image": "/products/ahwar-recliner.jpg",
+  "source": "Clidor · HC-LIVI-RECL-004"
+ },
+ {
+  "id": "shatt-recliner",
+  "name": "Shatt Recliner",
+  "nameAr": "كرسي استرخاء Shatt",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.94,
+   "depth": 1.07,
+   "height": 1.05
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $3,400",
+  "image": "/products/shatt-recliner.jpg",
+  "source": "Home Center · HC-LIVI-RECL-005"
+ },
+ {
+  "id": "dijla-recliner",
+  "name": "Dijla Recliner",
+  "nameAr": "كرسي استرخاء Dijla",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.93,
+   "depth": 1.06,
+   "height": 1.06
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/dijla-recliner.jpg",
+  "source": "In House · HC-LIVI-RECL-006"
+ },
+ {
+  "id": "anbar-recliner",
+  "name": "Anbar Recliner",
+  "nameAr": "كرسي استرخاء Anbar",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.94,
+   "depth": 1,
+   "height": 1.1
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $3,150",
+  "image": "/products/anbar-recliner.jpg",
+  "source": "Veranda · HC-LIVI-RECL-007"
+ },
+ {
+  "id": "wasit-recliner",
+  "name": "Wasit Recliner",
+  "nameAr": "كرسي استرخاء Wasit",
+  "room": "Living Room",
+  "subcategory": "Recliners",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 1,
+   "depth": 1.04,
+   "height": 1.05
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $4,150",
+  "image": "/products/wasit-recliner.jpg",
+  "source": "Clidor · HC-LIVI-RECL-008"
+ },
+ {
+  "id": "maysan-accent-chair",
+  "name": "Maysan Accent Chair",
+  "nameAr": "كرسي Maysan",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.87,
+   "depth": 0.73,
+   "height": 0.84
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $1,250",
+  "image": "/products/maysan-accent-chair.jpg",
+  "source": "Home Center · HC-LIVI-ACCE-001"
+ },
+ {
+  "id": "kirkuk-accent-chair",
+  "name": "Kirkuk Accent Chair",
+  "nameAr": "كرسي Kirkuk",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.82,
+   "depth": 0.79,
+   "height": 0.93
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/kirkuk-accent-chair.jpg",
+  "source": "In House · HC-LIVI-ACCE-002"
+ },
+ {
+  "id": "erbil-accent-chair",
+  "name": "Erbil Accent Chair",
+  "nameAr": "كرسي Erbil",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.83,
+   "depth": 0.88,
+   "height": 0.93
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $1,150",
+  "image": "/products/erbil-accent-chair.jpg",
+  "source": "Veranda · HC-LIVI-ACCE-003"
+ },
+ {
+  "id": "duhok-accent-chair",
+  "name": "Duhok Accent Chair",
+  "nameAr": "كرسي Duhok",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.77,
+   "depth": 0.83,
+   "height": 0.88
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,950",
+  "image": "/products/duhok-accent-chair.jpg",
+  "source": "Clidor · HC-LIVI-ACCE-004"
+ },
+ {
+  "id": "halabja-accent-chair",
+  "name": "Halabja Accent Chair",
+  "nameAr": "كرسي Halabja",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.86,
+   "depth": 0.85,
+   "height": 0.9
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $2,050",
+  "image": "/products/halabja-accent-chair.jpg",
+  "source": "Home Center · HC-LIVI-ACCE-005"
+ },
+ {
+  "id": "amara-accent-chair",
+  "name": "Amara Accent Chair",
+  "nameAr": "كرسي Amara",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.89,
+   "depth": 0.79,
+   "height": 0.92
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $2,650",
+  "image": "/products/amara-accent-chair.jpg",
+  "source": "In House · HC-LIVI-ACCE-006"
+ },
+ {
+  "id": "kufa-accent-chair",
+  "name": "Kufa Accent Chair",
+  "nameAr": "كرسي Kufa",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.76,
+   "depth": 0.76,
+   "height": 0.91
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $2,200",
+  "image": "/products/kufa-accent-chair.jpg",
+  "source": "Veranda · HC-LIVI-ACCE-007"
+ },
+ {
+  "id": "hilla-accent-chair",
+  "name": "Hilla Accent Chair",
+  "nameAr": "كرسي Hilla",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.85,
+   "depth": 0.82,
+   "height": 0.86
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $1,500",
+  "image": "/products/hilla-accent-chair.jpg",
+  "source": "Clidor · HC-LIVI-ACCE-008"
+ },
+ {
+  "id": "ramadi-accent-chair",
+  "name": "Ramadi Accent Chair",
+  "nameAr": "كرسي Ramadi",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.73,
+   "depth": 0.79,
+   "height": 0.83
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/ramadi-accent-chair.jpg",
+  "source": "Home Center · HC-LIVI-ACCE-009"
+ },
+ {
+  "id": "tikrit-accent-chair",
+  "name": "Tikrit Accent Chair",
+  "nameAr": "كرسي Tikrit",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.88,
+   "depth": 0.87,
+   "height": 0.95
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $1,000",
+  "image": "/products/tikrit-accent-chair.jpg",
+  "source": "In House · HC-LIVI-ACCE-010"
+ },
+ {
+  "id": "baquba-accent-chair",
+  "name": "Baquba Accent Chair",
+  "nameAr": "كرسي Baquba",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.86,
+   "depth": 0.86,
+   "height": 0.88
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $1,600",
+  "image": "/products/baquba-accent-chair.jpg",
+  "source": "Veranda · HC-LIVI-ACCE-011"
+ },
+ {
+  "id": "zubair-accent-chair",
+  "name": "Zubair Accent Chair",
+  "nameAr": "كرسي Zubair",
+  "room": "Living Room",
+  "subcategory": "Accent Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.74,
+   "depth": 0.72,
+   "height": 0.91
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/zubair-accent-chair.jpg",
+  "source": "Clidor · HC-LIVI-ACCE-012"
+ },
+ {
+  "id": "faw-coffee-table",
+  "name": "Faw Coffee Table",
+  "nameAr": "طاولة قهوة Faw",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.04,
+   "depth": 0.68,
+   "height": 0.46
+  },
+  "material": "Carrara Marble · Brass",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $2,300",
+  "image": "/products/faw-coffee-table.jpg",
+  "source": "Home Center · HC-LIVI-COFF-001"
+ },
+ {
+  "id": "rumaila-coffee-table",
+  "name": "Rumaila Coffee Table",
+  "nameAr": "طاولة قهوة Rumaila",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.2,
+   "depth": 0.8,
+   "height": 0.44
+  },
+  "material": "Travertine · Solid Oak",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,250",
+  "image": "/products/rumaila-coffee-table.jpg",
+  "source": "In House · HC-LIVI-COFF-002"
+ },
+ {
+  "id": "borsippa-coffee-table",
+  "name": "Borsippa Coffee Table",
+  "nameAr": "طاولة قهوة Borsippa",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.31,
+   "depth": 0.68,
+   "height": 0.39
+  },
+  "material": "Travertine · Solid Oak",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,450",
+  "image": "/products/borsippa-coffee-table.jpg",
+  "source": "Veranda · HC-LIVI-COFF-003"
+ },
+ {
+  "id": "lagash-coffee-table",
+  "name": "Lagash Coffee Table",
+  "nameAr": "طاولة قهوة Lagash",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.3,
+   "depth": 0.73,
+   "height": 0.41
+  },
+  "material": "Carrara Marble · Brass",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $1,150",
+  "image": "/products/lagash-coffee-table.jpg",
+  "source": "Clidor · HC-LIVI-COFF-004"
+ },
+ {
+  "id": "nippur-coffee-table",
+  "name": "Nippur Coffee Table",
+  "nameAr": "طاولة قهوة Nippur",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.37,
+   "depth": 0.79,
+   "height": 0.38
+  },
+  "material": "Tempered Glass · Blackened Steel",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,100",
+  "image": "/products/nippur-coffee-table.jpg",
+  "source": "Home Center · HC-LIVI-COFF-005"
+ },
+ {
+  "id": "eridu-coffee-table",
+  "name": "Eridu Coffee Table",
+  "nameAr": "طاولة قهوة Eridu",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.37,
+   "depth": 0.78,
+   "height": 0.42
+  },
+  "material": "Travertine · Solid Oak",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,550",
+  "image": "/products/eridu-coffee-table.jpg",
+  "source": "In House · HC-LIVI-COFF-006"
+ },
+ {
+  "id": "kish-coffee-table",
+  "name": "Kish Coffee Table",
+  "nameAr": "طاولة قهوة Kish",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.11,
+   "depth": 0.67,
+   "height": 0.45
+  },
+  "material": "Carrara Marble · Brass",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/kish-coffee-table.jpg",
+  "source": "Veranda · HC-LIVI-COFF-007"
+ },
+ {
+  "id": "larsa-coffee-table",
+  "name": "Larsa Coffee Table",
+  "nameAr": "طاولة قهوة Larsa",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.17,
+   "depth": 0.72,
+   "height": 0.43
+  },
+  "material": "Carrara Marble · Brass",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $2,800",
+  "image": "/products/larsa-coffee-table.jpg",
+  "source": "Clidor · HC-LIVI-COFF-008"
+ },
+ {
+  "id": "mari-coffee-table",
+  "name": "Mari Coffee Table",
+  "nameAr": "طاولة قهوة Mari",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.11,
+   "depth": 0.63,
+   "height": 0.4
+  },
+  "material": "Travertine · Solid Oak",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $950",
+  "image": "/products/mari-coffee-table.jpg",
+  "source": "Home Center · HC-LIVI-COFF-009"
+ },
+ {
+  "id": "nuzi-coffee-table",
+  "name": "Nuzi Coffee Table",
+  "nameAr": "طاولة قهوة Nuzi",
+  "room": "Living Room",
+  "subcategory": "Coffee Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.18,
+   "depth": 0.69,
+   "height": 0.45
+  },
+  "material": "Carrara Marble · Brass",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/nuzi-coffee-table.jpg",
+  "source": "In House · HC-LIVI-COFF-010"
+ },
+ {
+  "id": "sippar-side-table",
+  "name": "Sippar Side Table",
+  "nameAr": "طاولة جانبية Sippar",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.45,
+   "depth": 0.51,
+   "height": 0.58
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $700",
+  "image": "/products/sippar-side-table.jpg",
+  "source": "Veranda · HC-LIVI-SIDE-001"
+ },
+ {
+  "id": "najran-side-table",
+  "name": "Najran Side Table",
+  "nameAr": "طاولة جانبية Najran",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.48,
+   "depth": 0.53,
+   "height": 0.53
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/najran-side-table.jpg",
+  "source": "Clidor · HC-LIVI-SIDE-002"
+ },
+ {
+  "id": "palmyra-side-table",
+  "name": "Palmyra Side Table",
+  "nameAr": "طاولة جانبية Palmyra",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.49,
+   "depth": 0.57,
+   "height": 0.59
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/palmyra-side-table.jpg",
+  "source": "Home Center · HC-LIVI-SIDE-003"
+ },
+ {
+  "id": "petra-side-table",
+  "name": "Petra Side Table",
+  "nameAr": "طاولة جانبية Petra",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.56,
+   "depth": 0.51,
+   "height": 0.57
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $650",
+  "image": "/products/petra-side-table.jpg",
+  "source": "In House · HC-LIVI-SIDE-004"
+ },
+ {
+  "id": "byblos-side-table",
+  "name": "Byblos Side Table",
+  "nameAr": "طاولة جانبية Byblos",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.59,
+   "depth": 0.43,
+   "height": 0.57
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/byblos-side-table.jpg",
+  "source": "Veranda · HC-LIVI-SIDE-005"
+ },
+ {
+  "id": "tyre-side-table",
+  "name": "Tyre Side Table",
+  "nameAr": "طاولة جانبية Tyre",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.53,
+   "depth": 0.47,
+   "height": 0.59
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $650",
+  "image": "/products/tyre-side-table.jpg",
+  "source": "Clidor · HC-LIVI-SIDE-006"
+ },
+ {
+  "id": "sidon-side-table",
+  "name": "Sidon Side Table",
+  "nameAr": "طاولة جانبية Sidon",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.49,
+   "depth": 0.5,
+   "height": 0.58
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $500",
+  "image": "/products/sidon-side-table.jpg",
+  "source": "Home Center · HC-LIVI-SIDE-007"
+ },
+ {
+  "id": "ugarit-side-table",
+  "name": "Ugarit Side Table",
+  "nameAr": "طاولة جانبية Ugarit",
+  "room": "Living Room",
+  "subcategory": "Side Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.46,
+   "depth": 0.53,
+   "height": 0.52
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $600",
+  "image": "/products/ugarit-side-table.jpg",
+  "source": "In House · HC-LIVI-SIDE-008"
+ },
+ {
+  "id": "ebla-console",
+  "name": "Ebla Console",
+  "nameAr": "كونسول Ebla",
+  "room": "Living Room",
+  "subcategory": "Console Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.45,
+   "depth": 0.36,
+   "height": 0.81
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $2,550",
+  "image": "/products/ebla-console.jpg",
+  "source": "Veranda · HC-LIVI-CONS-001"
+ },
+ {
+  "id": "akkad-console",
+  "name": "Akkad Console",
+  "nameAr": "كونسول Akkad",
+  "room": "Living Room",
+  "subcategory": "Console Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.47,
+   "depth": 0.41,
+   "height": 0.83
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/akkad-console.jpg",
+  "source": "Clidor · HC-LIVI-CONS-002"
+ },
+ {
+  "id": "aram-console",
+  "name": "Aram Console",
+  "nameAr": "كونسول Aram",
+  "room": "Living Room",
+  "subcategory": "Console Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.27,
+   "depth": 0.37,
+   "height": 0.83
+  },
+  "material": "Solid Walnut",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,550",
+  "image": "/products/aram-console.jpg",
+  "source": "Home Center · HC-LIVI-CONS-003"
+ },
+ {
+  "id": "levant-console",
+  "name": "Levant Console",
+  "nameAr": "كونسول Levant",
+  "room": "Living Room",
+  "subcategory": "Console Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.3,
+   "depth": 0.39,
+   "height": 0.82
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/levant-console.jpg",
+  "source": "In House · HC-LIVI-CONS-004"
+ },
+ {
+  "id": "cyrus-console",
+  "name": "Cyrus Console",
+  "nameAr": "كونسول Cyrus",
+  "room": "Living Room",
+  "subcategory": "Console Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.26,
+   "depth": 0.39,
+   "height": 0.8
+  },
+  "material": "Solid Walnut",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/cyrus-console.jpg",
+  "source": "Veranda · HC-LIVI-CONS-005"
+ },
+ {
+  "id": "darius-console",
+  "name": "Darius Console",
+  "nameAr": "كونسول Darius",
+  "room": "Living Room",
+  "subcategory": "Console Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.29,
+   "depth": 0.36,
+   "height": 0.8
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,150",
+  "image": "/products/darius-console.jpg",
+  "source": "Clidor · HC-LIVI-CONS-006"
+ },
+ {
+  "id": "ishtar-media-unit",
+  "name": "Ishtar Media Unit",
+  "nameAr": "وحدة تلفاز Ishtar",
+  "room": "Living Room",
+  "subcategory": "TV Units",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.85,
+   "depth": 0.47,
+   "height": 0.62
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $2,550",
+  "image": "/products/ishtar-media-unit.jpg",
+  "source": "Home Center · HC-LIVI-TVUN-001"
+ },
+ {
+  "id": "tigris-media-unit",
+  "name": "Tigris Media Unit",
+  "nameAr": "وحدة تلفاز Tigris",
+  "room": "Living Room",
+  "subcategory": "TV Units",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.62,
+   "depth": 0.47,
+   "height": 0.51
+  },
+  "material": "Solid Walnut",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,400",
+  "image": "/products/tigris-media-unit.jpg",
+  "source": "In House · HC-LIVI-TVUN-002"
+ },
+ {
+  "id": "euphrates-media-unit",
+  "name": "Euphrates Media Unit",
+  "nameAr": "وحدة تلفاز Euphrates",
+  "room": "Living Room",
+  "subcategory": "TV Units",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.65,
+   "depth": 0.42,
+   "height": 0.51
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,450",
+  "image": "/products/euphrates-media-unit.jpg",
+  "source": "Veranda · HC-LIVI-TVUN-003"
+ },
+ {
+  "id": "babylon-media-unit",
+  "name": "Babylon Media Unit",
+  "nameAr": "وحدة تلفاز Babylon",
+  "room": "Living Room",
+  "subcategory": "TV Units",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 2,
+   "depth": 0.5,
+   "height": 0.6
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $2,200",
+  "image": "/products/babylon-media-unit.jpg",
+  "source": "Clidor · HC-LIVI-TVUN-004"
+ },
+ {
+  "id": "nineveh-media-unit",
+  "name": "Nineveh Media Unit",
+  "nameAr": "وحدة تلفاز Nineveh",
+  "room": "Living Room",
+  "subcategory": "TV Units",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.82,
+   "depth": 0.42,
+   "height": 0.61
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,200",
+  "image": "/products/nineveh-media-unit.jpg",
+  "source": "Home Center · HC-LIVI-TVUN-005"
+ },
+ {
+  "id": "uruk-media-unit",
+  "name": "Uruk Media Unit",
+  "nameAr": "وحدة تلفاز Uruk",
+  "room": "Living Room",
+  "subcategory": "TV Units",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 2.01,
+   "depth": 0.44,
+   "height": 0.53
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $2,950",
+  "image": "/products/uruk-media-unit.jpg",
+  "source": "In House · HC-LIVI-TVUN-006"
+ },
+ {
+  "id": "sumer-bookcase",
+  "name": "Sumer Bookcase",
+  "nameAr": "مكتبة Sumer",
+  "room": "Living Room",
+  "subcategory": "Bookcases",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.08,
+   "depth": 0.41,
+   "height": 1.91
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $3,100",
+  "image": "/products/sumer-bookcase.jpg",
+  "source": "Veranda · HC-LIVI-BOOK-001"
+ },
+ {
+  "id": "assur-bookcase",
+  "name": "Assur Bookcase",
+  "nameAr": "مكتبة Assur",
+  "room": "Living Room",
+  "subcategory": "Bookcases",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.07,
+   "depth": 0.38,
+   "height": 2.05
+  },
+  "material": "Solid Walnut",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,800",
+  "image": "/products/assur-bookcase.jpg",
+  "source": "Clidor · HC-LIVI-BOOK-002"
+ },
+ {
+  "id": "mosul-bookcase",
+  "name": "Mosul Bookcase",
+  "nameAr": "مكتبة Mosul",
+  "room": "Living Room",
+  "subcategory": "Bookcases",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.91,
+   "depth": 0.39,
+   "height": 2.04
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,800",
+  "image": "/products/mosul-bookcase.jpg",
+  "source": "Home Center · HC-LIVI-BOOK-003"
+ },
+ {
+  "id": "basra-bookcase",
+  "name": "Basra Bookcase",
+  "nameAr": "مكتبة Basra",
+  "room": "Living Room",
+  "subcategory": "Bookcases",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.12,
+   "depth": 0.36,
+   "height": 1.97
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,700",
+  "image": "/products/basra-bookcase.jpg",
+  "source": "In House · HC-LIVI-BOOK-004"
+ },
+ {
+  "id": "najaf-bookcase",
+  "name": "Najaf Bookcase",
+  "nameAr": "مكتبة Najaf",
+  "room": "Living Room",
+  "subcategory": "Bookcases",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.15,
+   "depth": 0.39,
+   "height": 1.9
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,050",
+  "image": "/products/najaf-bookcase.jpg",
+  "source": "Veranda · HC-LIVI-BOOK-005"
+ },
+ {
+  "id": "karbala-bookcase",
+  "name": "Karbala Bookcase",
+  "nameAr": "مكتبة Karbala",
+  "room": "Living Room",
+  "subcategory": "Bookcases",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.17,
+   "depth": 0.39,
+   "height": 1.98
+  },
+  "material": "Solid Walnut",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $2,450",
+  "image": "/products/karbala-bookcase.jpg",
+  "source": "Clidor · HC-LIVI-BOOK-006"
+ },
+ {
+  "id": "samarra-ottoman",
+  "name": "Samarra Ottoman",
+  "nameAr": "بوف Samarra",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.12,
+   "depth": 0.6,
+   "height": 0.46
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $1,400",
+  "image": "/products/samarra-ottoman.jpg",
+  "source": "Home Center · HC-LIVI-OTTO-001"
+ },
+ {
+  "id": "hatra-ottoman",
+  "name": "Hatra Ottoman",
+  "nameAr": "بوف Hatra",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 0.84,
+   "depth": 0.65,
+   "height": 0.46
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $850",
+  "image": "/products/hatra-ottoman.jpg",
+  "source": "In House · HC-LIVI-OTTO-002"
+ },
+ {
+  "id": "ctesiphon-ottoman",
+  "name": "Ctesiphon Ottoman",
+  "nameAr": "بوف Ctesiphon",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 0.76,
+   "depth": 0.67,
+   "height": 0.44
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $550",
+  "image": "/products/ctesiphon-ottoman.jpg",
+  "source": "Veranda · HC-LIVI-OTTO-003"
+ },
+ {
+  "id": "zagros-ottoman",
+  "name": "Zagros Ottoman",
+  "nameAr": "بوف Zagros",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 0.83,
+   "depth": 0.69,
+   "height": 0.42
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/zagros-ottoman.jpg",
+  "source": "Clidor · HC-LIVI-OTTO-004"
+ },
+ {
+  "id": "taurus-ottoman",
+  "name": "Taurus Ottoman",
+  "nameAr": "بوف Taurus",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.09,
+   "depth": 0.52,
+   "height": 0.46
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $1,500",
+  "image": "/products/taurus-ottoman.jpg",
+  "source": "Home Center · HC-LIVI-OTTO-005"
+ },
+ {
+  "id": "mansour-ottoman",
+  "name": "Mansour Ottoman",
+  "nameAr": "بوف Mansour",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 0.96,
+   "depth": 0.59,
+   "height": 0.41
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $950",
+  "image": "/products/mansour-ottoman.jpg",
+  "source": "In House · HC-LIVI-OTTO-006"
+ },
+ {
+  "id": "rusafa-ottoman",
+  "name": "Rusafa Ottoman",
+  "nameAr": "بوف Rusafa",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.09,
+   "depth": 0.57,
+   "height": 0.46
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,200",
+  "image": "/products/rusafa-ottoman.jpg",
+  "source": "Veranda · HC-LIVI-OTTO-007"
+ },
+ {
+  "id": "karkh-ottoman",
+  "name": "Karkh Ottoman",
+  "nameAr": "بوف Karkh",
+  "room": "Living Room",
+  "subcategory": "Ottomans & Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.02,
+   "depth": 0.58,
+   "height": 0.41
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/karkh-ottoman.jpg",
+  "source": "Clidor · HC-LIVI-OTTO-008"
+ },
+ {
+  "id": "adhamiya-rug",
+  "name": "Adhamiya Rug",
+  "nameAr": "سجادة Adhamiya",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1.56,
+   "height": 0.02
+  },
+  "material": "Hand-Knotted Wool",
+  "color": "Sand",
+  "colors": [
+   {
+    "id": "sand",
+    "hex": "#d8c9b4"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/adhamiya-rug.jpg",
+  "source": "Home Center · HC-LIVI-RUGS-001"
+ },
+ {
+  "id": "kadhimiya-rug",
+  "name": "Kadhimiya Rug",
+  "nameAr": "سجادة Kadhimiya",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.37,
+   "depth": 1.67,
+   "height": 0.02
+  },
+  "material": "Wool · Viscose Blend",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "clay",
+    "hex": "#b07a5a"
+   }
+  ],
+  "price": "from $2,250",
+  "image": "/products/kadhimiya-rug.jpg",
+  "source": "In House · HC-LIVI-RUGS-002"
+ },
+ {
+  "id": "sennar-rug",
+  "name": "Sennar Rug",
+  "nameAr": "سجادة Sennar",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.53,
+   "depth": 1.75,
+   "height": 0.03
+  },
+  "material": "Hand-Tufted Wool · Silk",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $3,550",
+  "image": "/products/sennar-rug.jpg",
+  "source": "Veranda · HC-LIVI-RUGS-003"
+ },
+ {
+  "id": "sabkha-rug",
+  "name": "Sabkha Rug",
+  "nameAr": "سجادة Sabkha",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.96,
+   "depth": 1.96,
+   "height": 0.02
+  },
+  "material": "Wool · Viscose Blend",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $1,700",
+  "image": "/products/sabkha-rug.jpg",
+  "source": "Clidor · HC-LIVI-RUGS-004"
+ },
+ {
+  "id": "ahwar-rug",
+  "name": "Ahwar Rug",
+  "nameAr": "سجادة Ahwar",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.27,
+   "depth": 1.96,
+   "height": 0.02
+  },
+  "material": "Hand-Knotted Wool",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "sand",
+    "hex": "#d8c9b4"
+   }
+  ],
+  "price": "from $2,150",
+  "image": "/products/ahwar-rug.jpg",
+  "source": "Home Center · HC-LIVI-RUGS-005"
+ },
+ {
+  "id": "shatt-rug",
+  "name": "Shatt Rug",
+  "nameAr": "سجادة Shatt",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.5,
+   "depth": 1.94,
+   "height": 0.02
+  },
+  "material": "Flatweave Cotton",
+  "color": "Clay",
+  "colors": [
+   {
+    "id": "clay",
+    "hex": "#b07a5a"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $600",
+  "image": "/products/shatt-rug.jpg",
+  "source": "In House · HC-LIVI-RUGS-006"
+ },
+ {
+  "id": "dijla-rug",
+  "name": "Dijla Rug",
+  "nameAr": "سجادة Dijla",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.83,
+   "depth": 1.71,
+   "height": 0.03
+  },
+  "material": "Wool · Viscose Blend",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $3,550",
+  "image": "/products/dijla-rug.jpg",
+  "source": "Veranda · HC-LIVI-RUGS-007"
+ },
+ {
+  "id": "anbar-rug",
+  "name": "Anbar Rug",
+  "nameAr": "سجادة Anbar",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.6,
+   "depth": 1.41,
+   "height": 0.02
+  },
+  "material": "Flatweave Cotton",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "clay",
+    "hex": "#b07a5a"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $800",
+  "image": "/products/anbar-rug.jpg",
+  "source": "Clidor · HC-LIVI-RUGS-008"
+ },
+ {
+  "id": "wasit-rug",
+  "name": "Wasit Rug",
+  "nameAr": "سجادة Wasit",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.91,
+   "depth": 1.77,
+   "height": 0.03
+  },
+  "material": "Flatweave Cotton",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "clay",
+    "hex": "#b07a5a"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $2,600",
+  "image": "/products/wasit-rug.jpg",
+  "source": "Home Center · HC-LIVI-RUGS-009"
+ },
+ {
+  "id": "maysan-rug",
+  "name": "Maysan Rug",
+  "nameAr": "سجادة Maysan",
+  "room": "Living Room",
+  "subcategory": "Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1.87,
+   "height": 0.03
+  },
+  "material": "Flatweave Cotton",
+  "color": "Clay",
+  "colors": [
+   {
+    "id": "clay",
+    "hex": "#b07a5a"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $700",
+  "image": "/products/maysan-rug.jpg",
+  "source": "In House · HC-LIVI-RUGS-010"
+ },
+ {
+  "id": "kirkuk-floor-lamp",
+  "name": "Kirkuk Floor Lamp",
+  "nameAr": "مصباح أرضي Kirkuk",
+  "room": "Living Room",
+  "subcategory": "Floor Lamps",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.43,
+   "depth": 0.48,
+   "height": 1.67
+  },
+  "material": "Brushed Brass · Linen Shade",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/kirkuk-floor-lamp.jpg",
+  "source": "Veranda · HC-LIVI-FLOO-001"
+ },
+ {
+  "id": "erbil-floor-lamp",
+  "name": "Erbil Floor Lamp",
+  "nameAr": "مصباح أرضي Erbil",
+  "room": "Living Room",
+  "subcategory": "Floor Lamps",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.44,
+   "depth": 0.43,
+   "height": 1.57
+  },
+  "material": "Alabaster · Brass",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $700",
+  "image": "/products/erbil-floor-lamp.jpg",
+  "source": "Clidor · HC-LIVI-FLOO-002"
+ },
+ {
+  "id": "duhok-floor-lamp",
+  "name": "Duhok Floor Lamp",
+  "nameAr": "مصباح أرضي Duhok",
+  "room": "Living Room",
+  "subcategory": "Floor Lamps",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.41,
+   "depth": 0.42,
+   "height": 1.78
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,400",
+  "image": "/products/duhok-floor-lamp.jpg",
+  "source": "Home Center · HC-LIVI-FLOO-003"
+ },
+ {
+  "id": "halabja-floor-lamp",
+  "name": "Halabja Floor Lamp",
+  "nameAr": "مصباح أرضي Halabja",
+  "room": "Living Room",
+  "subcategory": "Floor Lamps",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.46,
+   "depth": 0.46,
+   "height": 1.66
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/halabja-floor-lamp.jpg",
+  "source": "In House · HC-LIVI-FLOO-004"
+ },
+ {
+  "id": "amara-floor-lamp",
+  "name": "Amara Floor Lamp",
+  "nameAr": "مصباح أرضي Amara",
+  "room": "Living Room",
+  "subcategory": "Floor Lamps",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.49,
+   "depth": 0.46,
+   "height": 1.65
+  },
+  "material": "Antique Brass · Pleated Shade",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,150",
+  "image": "/products/amara-floor-lamp.jpg",
+  "source": "Veranda · HC-LIVI-FLOO-005"
+ },
+ {
+  "id": "kufa-floor-lamp",
+  "name": "Kufa Floor Lamp",
+  "nameAr": "مصباح أرضي Kufa",
+  "room": "Living Room",
+  "subcategory": "Floor Lamps",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.44,
+   "depth": 0.43,
+   "height": 1.57
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $650",
+  "image": "/products/kufa-floor-lamp.jpg",
+  "source": "Clidor · HC-LIVI-FLOO-006"
+ },
+ {
+  "id": "hilla-table-lamp",
+  "name": "Hilla Table Lamp",
+  "nameAr": "مصباح طاولة Hilla",
+  "room": "Living Room",
+  "subcategory": "Table Lamps",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.36,
+   "depth": 0.4,
+   "height": 0.58
+  },
+  "material": "Alabaster · Brass",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $850",
+  "image": "/products/hilla-table-lamp.jpg",
+  "source": "Home Center · HC-LIVI-TABL-001"
+ },
+ {
+  "id": "ramadi-table-lamp",
+  "name": "Ramadi Table Lamp",
+  "nameAr": "مصباح طاولة Ramadi",
+  "room": "Living Room",
+  "subcategory": "Table Lamps",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.39,
+   "depth": 0.41,
+   "height": 0.64
+  },
+  "material": "Antique Brass · Pleated Shade",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/ramadi-table-lamp.jpg",
+  "source": "In House · HC-LIVI-TABL-002"
+ },
+ {
+  "id": "tikrit-table-lamp",
+  "name": "Tikrit Table Lamp",
+  "nameAr": "مصباح طاولة Tikrit",
+  "room": "Living Room",
+  "subcategory": "Table Lamps",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.37,
+   "depth": 0.42,
+   "height": 0.62
+  },
+  "material": "Brushed Brass · Linen Shade",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $550",
+  "image": "/products/tikrit-table-lamp.jpg",
+  "source": "Veranda · HC-LIVI-TABL-003"
+ },
+ {
+  "id": "baquba-table-lamp",
+  "name": "Baquba Table Lamp",
+  "nameAr": "مصباح طاولة Baquba",
+  "room": "Living Room",
+  "subcategory": "Table Lamps",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.38,
+   "depth": 0.39,
+   "height": 0.67
+  },
+  "material": "Alabaster · Brass",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $550",
+  "image": "/products/baquba-table-lamp.jpg",
+  "source": "Clidor · HC-LIVI-TABL-004"
+ },
+ {
+  "id": "zubair-table-lamp",
+  "name": "Zubair Table Lamp",
+  "nameAr": "مصباح طاولة Zubair",
+  "room": "Living Room",
+  "subcategory": "Table Lamps",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.42,
+   "depth": 0.4,
+   "height": 0.51
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $400",
+  "image": "/products/zubair-table-lamp.jpg",
+  "source": "Home Center · HC-LIVI-TABL-005"
+ },
+ {
+  "id": "faw-table-lamp",
+  "name": "Faw Table Lamp",
+  "nameAr": "مصباح طاولة Faw",
+  "room": "Living Room",
+  "subcategory": "Table Lamps",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.33,
+   "depth": 0.42,
+   "height": 0.53
+  },
+  "material": "Alabaster · Brass",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/faw-table-lamp.jpg",
+  "source": "In House · HC-LIVI-TABL-006"
+ },
+ {
+  "id": "rumaila-mirror",
+  "name": "Rumaila Mirror",
+  "nameAr": "مرآة Rumaila",
+  "room": "Living Room",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.89,
+   "depth": 0.06,
+   "height": 1.62
+  },
+  "material": "Antiqued Glass · Oak Frame",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/rumaila-mirror.jpg",
+  "source": "Veranda · HC-LIVI-MIRR-001"
+ },
+ {
+  "id": "borsippa-mirror",
+  "name": "Borsippa Mirror",
+  "nameAr": "مرآة Borsippa",
+  "room": "Living Room",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.91,
+   "depth": 0.04,
+   "height": 1.7
+  },
+  "material": "Fluted Glass · Walnut",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/borsippa-mirror.jpg",
+  "source": "Clidor · HC-LIVI-MIRR-002"
+ },
+ {
+  "id": "lagash-mirror",
+  "name": "Lagash Mirror",
+  "nameAr": "مرآة Lagash",
+  "room": "Living Room",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.9,
+   "depth": 0.05,
+   "height": 1.51
+  },
+  "material": "Antiqued Glass · Oak Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,850",
+  "image": "/products/lagash-mirror.jpg",
+  "source": "Home Center · HC-LIVI-MIRR-003"
+ },
+ {
+  "id": "nippur-mirror",
+  "name": "Nippur Mirror",
+  "nameAr": "مرآة Nippur",
+  "room": "Living Room",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.75,
+   "depth": 0.05,
+   "height": 1.62
+  },
+  "material": "Bevelled Glass · Brass Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $600",
+  "image": "/products/nippur-mirror.jpg",
+  "source": "In House · HC-LIVI-MIRR-004"
+ },
+ {
+  "id": "eridu-mirror",
+  "name": "Eridu Mirror",
+  "nameAr": "مرآة Eridu",
+  "room": "Living Room",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.73,
+   "depth": 0.06,
+   "height": 1.53
+  },
+  "material": "Antiqued Glass · Oak Frame",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/eridu-mirror.jpg",
+  "source": "Veranda · HC-LIVI-MIRR-005"
+ },
+ {
+  "id": "kish-mirror",
+  "name": "Kish Mirror",
+  "nameAr": "مرآة Kish",
+  "room": "Living Room",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.93,
+   "depth": 0.06,
+   "height": 1.54
+  },
+  "material": "Bevelled Glass · Brass Frame",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/kish-mirror.jpg",
+  "source": "Clidor · HC-LIVI-MIRR-006"
+ },
+ {
+  "id": "larsa-artwork",
+  "name": "Larsa Artwork",
+  "nameAr": "لوحة جدارية Larsa",
+  "room": "Living Room",
+  "subcategory": "Wall Decor",
+  "category": "decor",
+  "primitive": "art",
+  "dimensions": {
+   "width": 1.11,
+   "depth": 0.05,
+   "height": 0.95
+  },
+  "material": "Hand-Finished Print · Brass Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/larsa-artwork.jpg",
+  "source": "Home Center · HC-LIVI-WALL-001"
+ },
+ {
+  "id": "mari-artwork",
+  "name": "Mari Artwork",
+  "nameAr": "لوحة جدارية Mari",
+  "room": "Living Room",
+  "subcategory": "Wall Decor",
+  "category": "decor",
+  "primitive": "art",
+  "dimensions": {
+   "width": 1.23,
+   "depth": 0.05,
+   "height": 1.03
+  },
+  "material": "Giclée Print · Walnut Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,250",
+  "image": "/products/mari-artwork.jpg",
+  "source": "In House · HC-LIVI-WALL-002"
+ },
+ {
+  "id": "nuzi-artwork",
+  "name": "Nuzi Artwork",
+  "nameAr": "لوحة جدارية Nuzi",
+  "room": "Living Room",
+  "subcategory": "Wall Decor",
+  "category": "decor",
+  "primitive": "art",
+  "dimensions": {
+   "width": 0.98,
+   "depth": 0.04,
+   "height": 1.19
+  },
+  "material": "Giclée Print · Walnut Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $950",
+  "image": "/products/nuzi-artwork.jpg",
+  "source": "Veranda · HC-LIVI-WALL-003"
+ },
+ {
+  "id": "sippar-artwork",
+  "name": "Sippar Artwork",
+  "nameAr": "لوحة جدارية Sippar",
+  "room": "Living Room",
+  "subcategory": "Wall Decor",
+  "category": "decor",
+  "primitive": "art",
+  "dimensions": {
+   "width": 1.27,
+   "depth": 0.06,
+   "height": 0.91
+  },
+  "material": "Giclée Print · Walnut Frame",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,250",
+  "image": "/products/sippar-artwork.jpg",
+  "source": "Clidor · HC-LIVI-WALL-004"
+ },
+ {
+  "id": "najran-artwork",
+  "name": "Najran Artwork",
+  "nameAr": "لوحة جدارية Najran",
+  "room": "Living Room",
+  "subcategory": "Wall Decor",
+  "category": "decor",
+  "primitive": "art",
+  "dimensions": {
+   "width": 1.22,
+   "depth": 0.06,
+   "height": 0.97
+  },
+  "material": "Giclée Print · Walnut Frame",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/najran-artwork.jpg",
+  "source": "Home Center · HC-LIVI-WALL-005"
+ },
+ {
+  "id": "palmyra-artwork",
+  "name": "Palmyra Artwork",
+  "nameAr": "لوحة جدارية Palmyra",
+  "room": "Living Room",
+  "subcategory": "Wall Decor",
+  "category": "decor",
+  "primitive": "art",
+  "dimensions": {
+   "width": 0.92,
+   "depth": 0.04,
+   "height": 1.03
+  },
+  "material": "Hand-Finished Print · Brass Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,000",
+  "image": "/products/palmyra-artwork.jpg",
+  "source": "In House · HC-LIVI-WALL-006"
+ },
+ {
+  "id": "petra-planter",
+  "name": "Petra Planter",
+  "nameAr": "نبتة Petra",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "plant",
+  "dimensions": {
+   "width": 0.47,
+   "depth": 0.3,
+   "height": 1.33
+  },
+  "material": "Faux Olive · Ceramic Pot",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $550",
+  "image": "/products/petra-planter.jpg",
+  "source": "Veranda · HC-LIVI-PLAN-001"
+ },
+ {
+  "id": "byblos-vase",
+  "name": "Byblos Vase",
+  "nameAr": "مزهرية Byblos",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "decor-vase",
+  "dimensions": {
+   "width": 0.35,
+   "depth": 0.48,
+   "height": 0.55
+  },
+  "material": "Stoneware · Matte Glaze",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $850",
+  "image": "/products/byblos-vase.jpg",
+  "source": "Clidor · HC-LIVI-PLAN-002"
+ },
+ {
+  "id": "tyre-bowl",
+  "name": "Tyre Bowl",
+  "nameAr": "وعاء Tyre",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "decor-vase",
+  "dimensions": {
+   "width": 0.46,
+   "depth": 0.43,
+   "height": 0.19
+  },
+  "material": "Sealed Terracotta",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "sand",
+    "hex": "#d8c9b4"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $800",
+  "image": "/products/tyre-bowl.jpg",
+  "source": "Home Center · HC-LIVI-PLAN-003"
+ },
+ {
+  "id": "sidon-planter",
+  "name": "Sidon Planter",
+  "nameAr": "نبتة Sidon",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "plant",
+  "dimensions": {
+   "width": 0.44,
+   "depth": 0.44,
+   "height": 1.4
+  },
+  "material": "Faux Olive · Ceramic Pot",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "sand",
+    "hex": "#d8c9b4"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $650",
+  "image": "/products/sidon-planter.jpg",
+  "source": "In House · HC-LIVI-PLAN-004"
+ },
+ {
+  "id": "ugarit-vase",
+  "name": "Ugarit Vase",
+  "nameAr": "مزهرية Ugarit",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "decor-vase",
+  "dimensions": {
+   "width": 0.43,
+   "depth": 0.32,
+   "height": 0.57
+  },
+  "material": "Sealed Terracotta",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $500",
+  "image": "/products/ugarit-vase.jpg",
+  "source": "Veranda · HC-LIVI-PLAN-005"
+ },
+ {
+  "id": "ebla-bowl",
+  "name": "Ebla Bowl",
+  "nameAr": "وعاء Ebla",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "decor-vase",
+  "dimensions": {
+   "width": 0.35,
+   "depth": 0.48,
+   "height": 0.22
+  },
+  "material": "Sealed Terracotta",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $450",
+  "image": "/products/ebla-bowl.jpg",
+  "source": "Clidor · HC-LIVI-PLAN-006"
+ },
+ {
+  "id": "akkad-planter",
+  "name": "Akkad Planter",
+  "nameAr": "نبتة Akkad",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "plant",
+  "dimensions": {
+   "width": 0.41,
+   "depth": 0.37,
+   "height": 1.21
+  },
+  "material": "Preserved Fern · Stoneware",
+  "color": "Sand",
+  "colors": [
+   {
+    "id": "sand",
+    "hex": "#d8c9b4"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $750",
+  "image": "/products/akkad-planter.jpg",
+  "source": "Home Center · HC-LIVI-PLAN-007"
+ },
+ {
+  "id": "aram-vase",
+  "name": "Aram Vase",
+  "nameAr": "مزهرية Aram",
+  "room": "Living Room",
+  "subcategory": "Plants & Accessories",
+  "category": "decor",
+  "primitive": "decor-vase",
+  "dimensions": {
+   "width": 0.46,
+   "depth": 0.32,
+   "height": 0.46
+  },
+  "material": "Sealed Terracotta",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "sand",
+    "hex": "#d8c9b4"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $250",
+  "image": "/products/aram-vase.jpg",
+  "source": "In House · HC-LIVI-PLAN-008"
+ },
+ {
+  "id": "levant-king-bed",
+  "name": "Levant King Bed",
+  "nameAr": "سرير مزدوج Levant",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 2.01,
+   "depth": 2.2,
+   "height": 1.1
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $7,600",
+  "image": "/products/levant-king-bed.jpg",
+  "source": "Veranda · HC-BEDR-KING-001"
+ },
+ {
+  "id": "cyrus-king-bed",
+  "name": "Cyrus King Bed",
+  "nameAr": "سرير مزدوج Cyrus",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.98,
+   "depth": 2.3,
+   "height": 1.09
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $8,000",
+  "image": "/products/cyrus-king-bed.jpg",
+  "source": "Clidor · HC-BEDR-KING-002"
+ },
+ {
+  "id": "darius-king-bed",
+  "name": "Darius King Bed",
+  "nameAr": "سرير مزدوج Darius",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 2.05,
+   "depth": 2.23,
+   "height": 1.12
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $6,550",
+  "image": "/products/darius-king-bed.jpg",
+  "source": "Home Center · HC-BEDR-KING-003"
+ },
+ {
+  "id": "ishtar-king-bed",
+  "name": "Ishtar King Bed",
+  "nameAr": "سرير مزدوج Ishtar",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.98,
+   "depth": 2.22,
+   "height": 1.11
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $6,100",
+  "image": "/products/ishtar-king-bed.jpg",
+  "source": "In House · HC-BEDR-KING-004"
+ },
+ {
+  "id": "tigris-king-bed",
+  "name": "Tigris King Bed",
+  "nameAr": "سرير مزدوج Tigris",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 2.04,
+   "depth": 2.23,
+   "height": 1.09
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $4,850",
+  "image": "/products/tigris-king-bed.jpg",
+  "source": "Veranda · HC-BEDR-KING-005"
+ },
+ {
+  "id": "euphrates-king-bed",
+  "name": "Euphrates King Bed",
+  "nameAr": "سرير مزدوج Euphrates",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.96,
+   "depth": 2.25,
+   "height": 1.17
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $8,150",
+  "image": "/products/euphrates-king-bed.jpg",
+  "source": "Clidor · HC-BEDR-KING-006"
+ },
+ {
+  "id": "babylon-king-bed",
+  "name": "Babylon King Bed",
+  "nameAr": "سرير مزدوج Babylon",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.96,
+   "depth": 2.24,
+   "height": 1.13
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $8,200",
+  "image": "/products/babylon-king-bed.jpg",
+  "source": "Home Center · HC-BEDR-KING-007"
+ },
+ {
+  "id": "nineveh-king-bed",
+  "name": "Nineveh King Bed",
+  "nameAr": "سرير مزدوج Nineveh",
+  "room": "Bedroom",
+  "subcategory": "King Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 2.08,
+   "depth": 2.17,
+   "height": 1.05
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $4,350",
+  "image": "/products/nineveh-king-bed.jpg",
+  "source": "In House · HC-BEDR-KING-008"
+ },
+ {
+  "id": "uruk-queen-bed",
+  "name": "Uruk Queen Bed",
+  "nameAr": "سرير مزدوج Uruk",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.71,
+   "depth": 2.15,
+   "height": 1.18
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $7,000",
+  "image": "/products/uruk-queen-bed.jpg",
+  "source": "Veranda · HC-BEDR-QUEE-001"
+ },
+ {
+  "id": "sumer-queen-bed",
+  "name": "Sumer Queen Bed",
+  "nameAr": "سرير مزدوج Sumer",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.66,
+   "depth": 2.22,
+   "height": 1.11
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $6,150",
+  "image": "/products/sumer-queen-bed.jpg",
+  "source": "Clidor · HC-BEDR-QUEE-002"
+ },
+ {
+  "id": "assur-queen-bed",
+  "name": "Assur Queen Bed",
+  "nameAr": "سرير مزدوج Assur",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.68,
+   "depth": 2.19,
+   "height": 1.15
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $3,650",
+  "image": "/products/assur-queen-bed.jpg",
+  "source": "Home Center · HC-BEDR-QUEE-003"
+ },
+ {
+  "id": "mosul-queen-bed",
+  "name": "Mosul Queen Bed",
+  "nameAr": "سرير مزدوج Mosul",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.76,
+   "depth": 2.23,
+   "height": 1.07
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $5,650",
+  "image": "/products/mosul-queen-bed.jpg",
+  "source": "In House · HC-BEDR-QUEE-004"
+ },
+ {
+  "id": "basra-queen-bed",
+  "name": "Basra Queen Bed",
+  "nameAr": "سرير مزدوج Basra",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.71,
+   "depth": 2.14,
+   "height": 1.01
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,400",
+  "image": "/products/basra-queen-bed.jpg",
+  "source": "Veranda · HC-BEDR-QUEE-005"
+ },
+ {
+  "id": "najaf-queen-bed",
+  "name": "Najaf Queen Bed",
+  "nameAr": "سرير مزدوج Najaf",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.66,
+   "depth": 2.19,
+   "height": 1.03
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $5,150",
+  "image": "/products/najaf-queen-bed.jpg",
+  "source": "Clidor · HC-BEDR-QUEE-006"
+ },
+ {
+  "id": "karbala-queen-bed",
+  "name": "Karbala Queen Bed",
+  "nameAr": "سرير مزدوج Karbala",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.73,
+   "depth": 2.16,
+   "height": 1.15
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $3,750",
+  "image": "/products/karbala-queen-bed.jpg",
+  "source": "Home Center · HC-BEDR-QUEE-007"
+ },
+ {
+  "id": "samarra-queen-bed",
+  "name": "Samarra Queen Bed",
+  "nameAr": "سرير مزدوج Samarra",
+  "room": "Bedroom",
+  "subcategory": "Queen Beds",
+  "category": "bed",
+  "primitive": "bed",
+  "dimensions": {
+   "width": 1.78,
+   "depth": 2.16,
+   "height": 1.2
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $6,600",
+  "image": "/products/samarra-queen-bed.jpg",
+  "source": "In House · HC-BEDR-QUEE-008"
+ },
+ {
+  "id": "hatra-nightstand",
+  "name": "Hatra Nightstand",
+  "nameAr": "كومدينو Hatra",
+  "room": "Bedroom",
+  "subcategory": "Nightstands",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.6,
+   "depth": 0.45,
+   "height": 0.53
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/hatra-nightstand.jpg",
+  "source": "Veranda · HC-BEDR-NIGH-001"
+ },
+ {
+  "id": "ctesiphon-nightstand",
+  "name": "Ctesiphon Nightstand",
+  "nameAr": "كومدينو Ctesiphon",
+  "room": "Bedroom",
+  "subcategory": "Nightstands",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.57,
+   "depth": 0.46,
+   "height": 0.52
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $500",
+  "image": "/products/ctesiphon-nightstand.jpg",
+  "source": "Clidor · HC-BEDR-NIGH-002"
+ },
+ {
+  "id": "zagros-nightstand",
+  "name": "Zagros Nightstand",
+  "nameAr": "كومدينو Zagros",
+  "room": "Bedroom",
+  "subcategory": "Nightstands",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.55,
+   "depth": 0.42,
+   "height": 0.59
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $1,350",
+  "image": "/products/zagros-nightstand.jpg",
+  "source": "Home Center · HC-BEDR-NIGH-003"
+ },
+ {
+  "id": "taurus-nightstand",
+  "name": "Taurus Nightstand",
+  "nameAr": "كومدينو Taurus",
+  "room": "Bedroom",
+  "subcategory": "Nightstands",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.58,
+   "depth": 0.41,
+   "height": 0.58
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $450",
+  "image": "/products/taurus-nightstand.jpg",
+  "source": "In House · HC-BEDR-NIGH-004"
+ },
+ {
+  "id": "mansour-nightstand",
+  "name": "Mansour Nightstand",
+  "nameAr": "كومدينو Mansour",
+  "room": "Bedroom",
+  "subcategory": "Nightstands",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.47,
+   "depth": 0.42,
+   "height": 0.61
+  },
+  "material": "Solid Walnut",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/mansour-nightstand.jpg",
+  "source": "Veranda · HC-BEDR-NIGH-005"
+ },
+ {
+  "id": "rusafa-nightstand",
+  "name": "Rusafa Nightstand",
+  "nameAr": "كومدينو Rusafa",
+  "room": "Bedroom",
+  "subcategory": "Nightstands",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.55,
+   "depth": 0.47,
+   "height": 0.6
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/rusafa-nightstand.jpg",
+  "source": "Clidor · HC-BEDR-NIGH-006"
+ },
+ {
+  "id": "karkh-dresser",
+  "name": "Karkh Dresser",
+  "nameAr": "تسريحة Karkh",
+  "room": "Bedroom",
+  "subcategory": "Dressers",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.29,
+   "depth": 0.48,
+   "height": 0.89
+  },
+  "material": "Solid Walnut",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,650",
+  "image": "/products/karkh-dresser.jpg",
+  "source": "Home Center · HC-BEDR-DRES-001"
+ },
+ {
+  "id": "adhamiya-dresser",
+  "name": "Adhamiya Dresser",
+  "nameAr": "تسريحة Adhamiya",
+  "room": "Bedroom",
+  "subcategory": "Dressers",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.53,
+   "depth": 0.48,
+   "height": 0.93
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $2,850",
+  "image": "/products/adhamiya-dresser.jpg",
+  "source": "In House · HC-BEDR-DRES-002"
+ },
+ {
+  "id": "kadhimiya-dresser",
+  "name": "Kadhimiya Dresser",
+  "nameAr": "تسريحة Kadhimiya",
+  "room": "Bedroom",
+  "subcategory": "Dressers",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.62,
+   "depth": 0.51,
+   "height": 0.84
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $3,750",
+  "image": "/products/kadhimiya-dresser.jpg",
+  "source": "Veranda · HC-BEDR-DRES-003"
+ },
+ {
+  "id": "sennar-dresser",
+  "name": "Sennar Dresser",
+  "nameAr": "تسريحة Sennar",
+  "room": "Bedroom",
+  "subcategory": "Dressers",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.27,
+   "depth": 0.47,
+   "height": 0.84
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $2,700",
+  "image": "/products/sennar-dresser.jpg",
+  "source": "Clidor · HC-BEDR-DRES-004"
+ },
+ {
+  "id": "sabkha-dresser",
+  "name": "Sabkha Dresser",
+  "nameAr": "تسريحة Sabkha",
+  "room": "Bedroom",
+  "subcategory": "Dressers",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.6,
+   "depth": 0.5,
+   "height": 0.81
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $3,000",
+  "image": "/products/sabkha-dresser.jpg",
+  "source": "Home Center · HC-BEDR-DRES-005"
+ },
+ {
+  "id": "ahwar-dresser",
+  "name": "Ahwar Dresser",
+  "nameAr": "تسريحة Ahwar",
+  "room": "Bedroom",
+  "subcategory": "Dressers",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.64,
+   "depth": 0.49,
+   "height": 0.85
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,700",
+  "image": "/products/ahwar-dresser.jpg",
+  "source": "In House · HC-BEDR-DRES-006"
+ },
+ {
+  "id": "shatt-wardrobe",
+  "name": "Shatt Wardrobe",
+  "nameAr": "خزانة ملابس Shatt",
+  "room": "Bedroom",
+  "subcategory": "Wardrobes",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 2.04,
+   "depth": 0.63,
+   "height": 2.01
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $4,250",
+  "image": "/products/shatt-wardrobe.jpg",
+  "source": "Veranda · HC-BEDR-WARD-001"
+ },
+ {
+  "id": "dijla-wardrobe",
+  "name": "Dijla Wardrobe",
+  "nameAr": "خزانة ملابس Dijla",
+  "room": "Bedroom",
+  "subcategory": "Wardrobes",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 2.02,
+   "depth": 0.64,
+   "height": 2.25
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $2,650",
+  "image": "/products/dijla-wardrobe.jpg",
+  "source": "Clidor · HC-BEDR-WARD-002"
+ },
+ {
+  "id": "anbar-wardrobe",
+  "name": "Anbar Wardrobe",
+  "nameAr": "خزانة ملابس Anbar",
+  "room": "Bedroom",
+  "subcategory": "Wardrobes",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.59,
+   "depth": 0.65,
+   "height": 2.07
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $4,700",
+  "image": "/products/anbar-wardrobe.jpg",
+  "source": "Home Center · HC-BEDR-WARD-003"
+ },
+ {
+  "id": "wasit-wardrobe",
+  "name": "Wasit Wardrobe",
+  "nameAr": "خزانة ملابس Wasit",
+  "room": "Bedroom",
+  "subcategory": "Wardrobes",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.6,
+   "depth": 0.68,
+   "height": 2.18
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $4,350",
+  "image": "/products/wasit-wardrobe.jpg",
+  "source": "In House · HC-BEDR-WARD-004"
+ },
+ {
+  "id": "maysan-wardrobe",
+  "name": "Maysan Wardrobe",
+  "nameAr": "خزانة ملابس Maysan",
+  "room": "Bedroom",
+  "subcategory": "Wardrobes",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.66,
+   "depth": 0.63,
+   "height": 2.09
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,700",
+  "image": "/products/maysan-wardrobe.jpg",
+  "source": "Veranda · HC-BEDR-WARD-005"
+ },
+ {
+  "id": "kirkuk-wardrobe",
+  "name": "Kirkuk Wardrobe",
+  "nameAr": "خزانة ملابس Kirkuk",
+  "room": "Bedroom",
+  "subcategory": "Wardrobes",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.58,
+   "depth": 0.61,
+   "height": 2.01
+  },
+  "material": "Solid Walnut",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,500",
+  "image": "/products/kirkuk-wardrobe.jpg",
+  "source": "Clidor · HC-BEDR-WARD-006"
+ },
+ {
+  "id": "erbil-bench",
+  "name": "Erbil Bench",
+  "nameAr": "مقعد Erbil",
+  "room": "Bedroom",
+  "subcategory": "Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.2,
+   "depth": 0.48,
+   "height": 0.47
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,650",
+  "image": "/products/erbil-bench.jpg",
+  "source": "Home Center · HC-BEDR-BENC-001"
+ },
+ {
+  "id": "duhok-bench",
+  "name": "Duhok Bench",
+  "nameAr": "مقعد Duhok",
+  "room": "Bedroom",
+  "subcategory": "Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.44,
+   "depth": 0.44,
+   "height": 0.46
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $1,350",
+  "image": "/products/duhok-bench.jpg",
+  "source": "In House · HC-BEDR-BENC-002"
+ },
+ {
+  "id": "halabja-bench",
+  "name": "Halabja Bench",
+  "nameAr": "مقعد Halabja",
+  "room": "Bedroom",
+  "subcategory": "Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.15,
+   "depth": 0.48,
+   "height": 0.47
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $1,650",
+  "image": "/products/halabja-bench.jpg",
+  "source": "Veranda · HC-BEDR-BENC-003"
+ },
+ {
+  "id": "amara-bench",
+  "name": "Amara Bench",
+  "nameAr": "مقعد Amara",
+  "room": "Bedroom",
+  "subcategory": "Benches",
+  "category": "chair",
+  "primitive": "ottoman",
+  "dimensions": {
+   "width": 1.11,
+   "depth": 0.47,
+   "height": 0.47
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $800",
+  "image": "/products/amara-bench.jpg",
+  "source": "Clidor · HC-BEDR-BENC-004"
+ },
+ {
+  "id": "kufa-floor-mirror",
+  "name": "Kufa Floor Mirror",
+  "nameAr": "مرآة أرضية Kufa",
+  "room": "Bedroom",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.9,
+   "depth": 0.05,
+   "height": 1.77
+  },
+  "material": "Bevelled Glass · Brass Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,400",
+  "image": "/products/kufa-floor-mirror.jpg",
+  "source": "Home Center · HC-BEDR-MIRR-001"
+ },
+ {
+  "id": "hilla-floor-mirror",
+  "name": "Hilla Floor Mirror",
+  "nameAr": "مرآة أرضية Hilla",
+  "room": "Bedroom",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.73,
+   "depth": 0.05,
+   "height": 1.6
+  },
+  "material": "Bevelled Glass · Brass Frame",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,000",
+  "image": "/products/hilla-floor-mirror.jpg",
+  "source": "In House · HC-BEDR-MIRR-002"
+ },
+ {
+  "id": "ramadi-floor-mirror",
+  "name": "Ramadi Floor Mirror",
+  "nameAr": "مرآة أرضية Ramadi",
+  "room": "Bedroom",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.7,
+   "depth": 0.05,
+   "height": 1.89
+  },
+  "material": "Bevelled Glass · Brass Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,600",
+  "image": "/products/ramadi-floor-mirror.jpg",
+  "source": "Veranda · HC-BEDR-MIRR-003"
+ },
+ {
+  "id": "tikrit-floor-mirror",
+  "name": "Tikrit Floor Mirror",
+  "nameAr": "مرآة أرضية Tikrit",
+  "room": "Bedroom",
+  "subcategory": "Mirrors",
+  "category": "decor",
+  "primitive": "mirror",
+  "dimensions": {
+   "width": 0.77,
+   "depth": 0.06,
+   "height": 1.71
+  },
+  "material": "Antiqued Glass · Oak Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $2,000",
+  "image": "/products/tikrit-floor-mirror.jpg",
+  "source": "Clidor · HC-BEDR-MIRR-004"
+ },
+ {
+  "id": "baquba-bedroom-rug",
+  "name": "Baquba Bedroom Rug",
+  "nameAr": "سجادة غرفة نوم Baquba",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.88,
+   "depth": 2.05,
+   "height": 0.03
+  },
+  "material": "Hand-Knotted Wool",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,050",
+  "image": "/products/baquba-bedroom-rug.jpg",
+  "source": "Home Center · HC-BEDR-BEDR-001"
+ },
+ {
+  "id": "zubair-bedroom-rug",
+  "name": "Zubair Bedroom Rug",
+  "nameAr": "سجادة غرفة نوم Zubair",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 3.05,
+   "depth": 1.96,
+   "height": 0.02
+  },
+  "material": "Wool · Viscose Blend",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,550",
+  "image": "/products/zubair-bedroom-rug.jpg",
+  "source": "In House · HC-BEDR-BEDR-002"
+ },
+ {
+  "id": "faw-bedroom-rug",
+  "name": "Faw Bedroom Rug",
+  "nameAr": "سجادة غرفة نوم Faw",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.41,
+   "depth": 1.87,
+   "height": 0.03
+  },
+  "material": "Flatweave Cotton",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $2,400",
+  "image": "/products/faw-bedroom-rug.jpg",
+  "source": "Veranda · HC-BEDR-BEDR-003"
+ },
+ {
+  "id": "rumaila-bedroom-rug",
+  "name": "Rumaila Bedroom Rug",
+  "nameAr": "سجادة غرفة نوم Rumaila",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.5,
+   "depth": 2.08,
+   "height": 0.03
+  },
+  "material": "Hand-Tufted Wool · Silk",
+  "color": "Forest",
+  "colors": [
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,600",
+  "image": "/products/rumaila-bedroom-rug.jpg",
+  "source": "Clidor · HC-BEDR-BEDR-004"
+ },
+ {
+  "id": "borsippa-bedroom-rug",
+  "name": "Borsippa Bedroom Rug",
+  "nameAr": "سجادة غرفة نوم Borsippa",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 2.42,
+   "depth": 2.16,
+   "height": 0.03
+  },
+  "material": "Wool · Viscose Blend",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "clay",
+    "hex": "#b07a5a"
+   }
+  ],
+  "price": "from $1,250",
+  "image": "/products/borsippa-bedroom-rug.jpg",
+  "source": "Home Center · HC-BEDR-BEDR-005"
+ },
+ {
+  "id": "lagash-bedroom-rug",
+  "name": "Lagash Bedroom Rug",
+  "nameAr": "سجادة غرفة نوم Lagash",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Rugs",
+  "category": "decor",
+  "primitive": "decor-rug",
+  "dimensions": {
+   "width": 3,
+   "depth": 1.93,
+   "height": 0.02
+  },
+  "material": "Flatweave Cotton",
+  "color": "Sand",
+  "colors": [
+   {
+    "id": "sand",
+    "hex": "#d8c9b4"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $2,800",
+  "image": "/products/lagash-bedroom-rug.jpg",
+  "source": "In House · HC-BEDR-BEDR-006"
+ },
+ {
+  "id": "nippur-pendant",
+  "name": "Nippur Pendant",
+  "nameAr": "ثُريا Nippur",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.42,
+   "depth": 0.58,
+   "height": 1.64
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/nippur-pendant.jpg",
+  "source": "Veranda · HC-BEDR-BEDR-001"
+ },
+ {
+  "id": "eridu-pendant",
+  "name": "Eridu Pendant",
+  "nameAr": "ثُريا Eridu",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.45,
+   "depth": 0.45,
+   "height": 1.62
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,550",
+  "image": "/products/eridu-pendant.jpg",
+  "source": "Clidor · HC-BEDR-BEDR-002"
+ },
+ {
+  "id": "kish-pendant",
+  "name": "Kish Pendant",
+  "nameAr": "ثُريا Kish",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.52,
+   "depth": 0.47,
+   "height": 1.62
+  },
+  "material": "Brushed Brass · Linen Shade",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,700",
+  "image": "/products/kish-pendant.jpg",
+  "source": "Home Center · HC-BEDR-BEDR-003"
+ },
+ {
+  "id": "larsa-pendant",
+  "name": "Larsa Pendant",
+  "nameAr": "ثُريا Larsa",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.52,
+   "depth": 0.41,
+   "height": 1.44
+  },
+  "material": "Antique Brass · Pleated Shade",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/larsa-pendant.jpg",
+  "source": "In House · HC-BEDR-BEDR-004"
+ },
+ {
+  "id": "mari-pendant",
+  "name": "Mari Pendant",
+  "nameAr": "ثُريا Mari",
+  "room": "Bedroom",
+  "subcategory": "Bedroom Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.54,
+   "depth": 0.43,
+   "height": 1.66
+  },
+  "material": "Brushed Brass · Linen Shade",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,850",
+  "image": "/products/mari-pendant.jpg",
+  "source": "Veranda · HC-BEDR-BEDR-005"
+ },
+ {
+  "id": "nuzi-dining-table",
+  "name": "Nuzi Dining Table",
+  "nameAr": "طاولة طعام Nuzi",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.51,
+   "depth": 1,
+   "height": 0.75
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $3,550",
+  "image": "/products/nuzi-dining-table.jpg",
+  "source": "Clidor · HC-DINI-DINI-001"
+ },
+ {
+  "id": "sippar-dining-table",
+  "name": "Sippar Dining Table",
+  "nameAr": "طاولة طعام Sippar",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.16,
+   "depth": 0.96,
+   "height": 0.78
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $4,900",
+  "image": "/products/sippar-dining-table.jpg",
+  "source": "Home Center · HC-DINI-DINI-002"
+ },
+ {
+  "id": "najran-dining-table",
+  "name": "Najran Dining Table",
+  "nameAr": "طاولة طعام Najran",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1.03,
+   "height": 0.76
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $5,950",
+  "image": "/products/najran-dining-table.jpg",
+  "source": "In House · HC-DINI-DINI-003"
+ },
+ {
+  "id": "palmyra-dining-table",
+  "name": "Palmyra Dining Table",
+  "nameAr": "طاولة طعام Palmyra",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.02,
+   "depth": 1.07,
+   "height": 0.74
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,750",
+  "image": "/products/palmyra-dining-table.jpg",
+  "source": "Veranda · HC-DINI-DINI-004"
+ },
+ {
+  "id": "petra-dining-table",
+  "name": "Petra Dining Table",
+  "nameAr": "طاولة طعام Petra",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.34,
+   "depth": 1.08,
+   "height": 0.75
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $5,400",
+  "image": "/products/petra-dining-table.jpg",
+  "source": "Clidor · HC-DINI-DINI-005"
+ },
+ {
+  "id": "byblos-dining-table",
+  "name": "Byblos Dining Table",
+  "nameAr": "طاولة طعام Byblos",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.35,
+   "depth": 1.09,
+   "height": 0.74
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $3,800",
+  "image": "/products/byblos-dining-table.jpg",
+  "source": "Home Center · HC-DINI-DINI-006"
+ },
+ {
+  "id": "tyre-dining-table",
+  "name": "Tyre Dining Table",
+  "nameAr": "طاولة طعام Tyre",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.05,
+   "depth": 1.05,
+   "height": 0.77
+  },
+  "material": "Solid Walnut",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $3,950",
+  "image": "/products/tyre-dining-table.jpg",
+  "source": "In House · HC-DINI-DINI-007"
+ },
+ {
+  "id": "sidon-dining-table",
+  "name": "Sidon Dining Table",
+  "nameAr": "طاولة طعام Sidon",
+  "room": "Dining",
+  "subcategory": "Dining Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.27,
+   "depth": 1.06,
+   "height": 0.78
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $3,700",
+  "image": "/products/sidon-dining-table.jpg",
+  "source": "Veranda · HC-DINI-DINI-008"
+ },
+ {
+  "id": "ugarit-dining-chair",
+  "name": "Ugarit Dining Chair",
+  "nameAr": "كرسي طعام Ugarit",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.55,
+   "depth": 0.55,
+   "height": 0.86
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,000",
+  "image": "/products/ugarit-dining-chair.jpg",
+  "source": "Clidor · HC-DINI-DINI-001"
+ },
+ {
+  "id": "ebla-dining-chair",
+  "name": "Ebla Dining Chair",
+  "nameAr": "كرسي طعام Ebla",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.55,
+   "depth": 0.54,
+   "height": 0.9
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $850",
+  "image": "/products/ebla-dining-chair.jpg",
+  "source": "Home Center · HC-DINI-DINI-002"
+ },
+ {
+  "id": "akkad-dining-chair",
+  "name": "Akkad Dining Chair",
+  "nameAr": "كرسي طعام Akkad",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.53,
+   "depth": 0.55,
+   "height": 0.95
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $550",
+  "image": "/products/akkad-dining-chair.jpg",
+  "source": "In House · HC-DINI-DINI-003"
+ },
+ {
+  "id": "aram-dining-chair",
+  "name": "Aram Dining Chair",
+  "nameAr": "كرسي طعام Aram",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.47,
+   "depth": 0.53,
+   "height": 0.89
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/aram-dining-chair.jpg",
+  "source": "Veranda · HC-DINI-DINI-004"
+ },
+ {
+  "id": "levant-dining-chair",
+  "name": "Levant Dining Chair",
+  "nameAr": "كرسي طعام Levant",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.54,
+   "depth": 0.53,
+   "height": 0.89
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/levant-dining-chair.jpg",
+  "source": "Clidor · HC-DINI-DINI-005"
+ },
+ {
+  "id": "cyrus-dining-chair",
+  "name": "Cyrus Dining Chair",
+  "nameAr": "كرسي طعام Cyrus",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.52,
+   "depth": 0.52,
+   "height": 0.95
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $500",
+  "image": "/products/cyrus-dining-chair.jpg",
+  "source": "Home Center · HC-DINI-DINI-006"
+ },
+ {
+  "id": "darius-dining-chair",
+  "name": "Darius Dining Chair",
+  "nameAr": "كرسي طعام Darius",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.55,
+   "depth": 0.59,
+   "height": 0.85
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $450",
+  "image": "/products/darius-dining-chair.jpg",
+  "source": "In House · HC-DINI-DINI-007"
+ },
+ {
+  "id": "ishtar-dining-chair",
+  "name": "Ishtar Dining Chair",
+  "nameAr": "كرسي طعام Ishtar",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.51,
+   "depth": 0.55,
+   "height": 0.92
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $500",
+  "image": "/products/ishtar-dining-chair.jpg",
+  "source": "Veranda · HC-DINI-DINI-008"
+ },
+ {
+  "id": "tigris-dining-chair",
+  "name": "Tigris Dining Chair",
+  "nameAr": "كرسي طعام Tigris",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.54,
+   "depth": 0.56,
+   "height": 0.94
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $800",
+  "image": "/products/tigris-dining-chair.jpg",
+  "source": "Clidor · HC-DINI-DINI-009"
+ },
+ {
+  "id": "euphrates-dining-chair",
+  "name": "Euphrates Dining Chair",
+  "nameAr": "كرسي طعام Euphrates",
+  "room": "Dining",
+  "subcategory": "Dining Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.48,
+   "depth": 0.6,
+   "height": 0.91
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $600",
+  "image": "/products/euphrates-dining-chair.jpg",
+  "source": "Home Center · HC-DINI-DINI-010"
+ },
+ {
+  "id": "babylon-dining-set",
+  "name": "Babylon Dining Set",
+  "nameAr": "طقم طعام Babylon",
+  "room": "Dining",
+  "subcategory": "Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.01,
+   "depth": 1.02,
+   "height": 0.77
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $6,950",
+  "image": "/products/babylon-dining-set.jpg",
+  "source": "In House · HC-DINI-DINI-001"
+ },
+ {
+  "id": "nineveh-dining-set",
+  "name": "Nineveh Dining Set",
+  "nameAr": "طقم طعام Nineveh",
+  "room": "Dining",
+  "subcategory": "Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.03,
+   "depth": 1.04,
+   "height": 0.75
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $8,650",
+  "image": "/products/nineveh-dining-set.jpg",
+  "source": "Veranda · HC-DINI-DINI-002"
+ },
+ {
+  "id": "uruk-dining-set",
+  "name": "Uruk Dining Set",
+  "nameAr": "طقم طعام Uruk",
+  "room": "Dining",
+  "subcategory": "Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1.04,
+   "height": 0.75
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $6,150",
+  "image": "/products/uruk-dining-set.jpg",
+  "source": "Clidor · HC-DINI-DINI-003"
+ },
+ {
+  "id": "sumer-dining-set",
+  "name": "Sumer Dining Set",
+  "nameAr": "طقم طعام Sumer",
+  "room": "Dining",
+  "subcategory": "Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1.04,
+   "height": 0.75
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $4,950",
+  "image": "/products/sumer-dining-set.jpg",
+  "source": "Home Center · HC-DINI-DINI-004"
+ },
+ {
+  "id": "assur-sideboard",
+  "name": "Assur Sideboard",
+  "nameAr": "بوفيه Assur",
+  "room": "Dining",
+  "subcategory": "Sideboards",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.83,
+   "depth": 0.51,
+   "height": 0.88
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $3,950",
+  "image": "/products/assur-sideboard.jpg",
+  "source": "In House · HC-DINI-SIDE-001"
+ },
+ {
+  "id": "mosul-sideboard",
+  "name": "Mosul Sideboard",
+  "nameAr": "بوفيه Mosul",
+  "room": "Dining",
+  "subcategory": "Sideboards",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.73,
+   "depth": 0.49,
+   "height": 0.86
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,500",
+  "image": "/products/mosul-sideboard.jpg",
+  "source": "Veranda · HC-DINI-SIDE-002"
+ },
+ {
+  "id": "basra-sideboard",
+  "name": "Basra Sideboard",
+  "nameAr": "بوفيه Basra",
+  "room": "Dining",
+  "subcategory": "Sideboards",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.78,
+   "depth": 0.45,
+   "height": 0.87
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,850",
+  "image": "/products/basra-sideboard.jpg",
+  "source": "Clidor · HC-DINI-SIDE-003"
+ },
+ {
+  "id": "najaf-sideboard",
+  "name": "Najaf Sideboard",
+  "nameAr": "بوفيه Najaf",
+  "room": "Dining",
+  "subcategory": "Sideboards",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 2.01,
+   "depth": 0.45,
+   "height": 0.82
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $2,800",
+  "image": "/products/najaf-sideboard.jpg",
+  "source": "Home Center · HC-DINI-SIDE-004"
+ },
+ {
+  "id": "karbala-sideboard",
+  "name": "Karbala Sideboard",
+  "nameAr": "بوفيه Karbala",
+  "room": "Dining",
+  "subcategory": "Sideboards",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 2,
+   "depth": 0.45,
+   "height": 0.87
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $1,700",
+  "image": "/products/karbala-sideboard.jpg",
+  "source": "In House · HC-DINI-SIDE-005"
+ },
+ {
+  "id": "samarra-sideboard",
+  "name": "Samarra Sideboard",
+  "nameAr": "بوفيه Samarra",
+  "room": "Dining",
+  "subcategory": "Sideboards",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.97,
+   "depth": 0.5,
+   "height": 0.91
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $2,300",
+  "image": "/products/samarra-sideboard.jpg",
+  "source": "Veranda · HC-DINI-SIDE-006"
+ },
+ {
+  "id": "hatra-bar-stool",
+  "name": "Hatra Bar Stool",
+  "nameAr": "كرسي بار Hatra",
+  "room": "Dining",
+  "subcategory": "Bar Stools",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.41,
+   "depth": 0.42,
+   "height": 1.08
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/hatra-bar-stool.jpg",
+  "source": "Clidor · HC-DINI-BARS-001"
+ },
+ {
+  "id": "ctesiphon-bar-stool",
+  "name": "Ctesiphon Bar Stool",
+  "nameAr": "كرسي بار Ctesiphon",
+  "room": "Dining",
+  "subcategory": "Bar Stools",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.49,
+   "depth": 0.43,
+   "height": 1.04
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $650",
+  "image": "/products/ctesiphon-bar-stool.jpg",
+  "source": "Home Center · HC-DINI-BARS-002"
+ },
+ {
+  "id": "zagros-bar-stool",
+  "name": "Zagros Bar Stool",
+  "nameAr": "كرسي بار Zagros",
+  "room": "Dining",
+  "subcategory": "Bar Stools",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.45,
+   "depth": 0.49,
+   "height": 1.02
+  },
+  "material": "Italian Velvet · Walnut Base",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/zagros-bar-stool.jpg",
+  "source": "In House · HC-DINI-BARS-003"
+ },
+ {
+  "id": "taurus-bar-stool",
+  "name": "Taurus Bar Stool",
+  "nameAr": "كرسي بار Taurus",
+  "room": "Dining",
+  "subcategory": "Bar Stools",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.46,
+   "depth": 0.43,
+   "height": 1.06
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $750",
+  "image": "/products/taurus-bar-stool.jpg",
+  "source": "Veranda · HC-DINI-BARS-004"
+ },
+ {
+  "id": "mansour-bar-stool",
+  "name": "Mansour Bar Stool",
+  "nameAr": "كرسي بار Mansour",
+  "room": "Dining",
+  "subcategory": "Bar Stools",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.46,
+   "depth": 0.43,
+   "height": 1.02
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $950",
+  "image": "/products/mansour-bar-stool.jpg",
+  "source": "Clidor · HC-DINI-BARS-005"
+ },
+ {
+  "id": "rusafa-bar-stool",
+  "name": "Rusafa Bar Stool",
+  "nameAr": "كرسي بار Rusafa",
+  "room": "Dining",
+  "subcategory": "Bar Stools",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.48,
+   "depth": 0.42,
+   "height": 1.02
+  },
+  "material": "Performance Linen · Kiln-Dried Hardwood",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $700",
+  "image": "/products/rusafa-bar-stool.jpg",
+  "source": "Home Center · HC-DINI-BARS-006"
+ },
+ {
+  "id": "karkh-chandelier",
+  "name": "Karkh Chandelier",
+  "nameAr": "ثُريا طعام Karkh",
+  "room": "Dining",
+  "subcategory": "Dining Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.52,
+   "depth": 0.76,
+   "height": 1.47
+  },
+  "material": "Antique Brass · Pleated Shade",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/karkh-chandelier.jpg",
+  "source": "In House · HC-DINI-DINI-001"
+ },
+ {
+  "id": "adhamiya-chandelier",
+  "name": "Adhamiya Chandelier",
+  "nameAr": "ثُريا طعام Adhamiya",
+  "room": "Dining",
+  "subcategory": "Dining Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.63,
+   "depth": 0.71,
+   "height": 1.48
+  },
+  "material": "Alabaster · Brass",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,200",
+  "image": "/products/adhamiya-chandelier.jpg",
+  "source": "Veranda · HC-DINI-DINI-002"
+ },
+ {
+  "id": "kadhimiya-chandelier",
+  "name": "Kadhimiya Chandelier",
+  "nameAr": "ثُريا طعام Kadhimiya",
+  "room": "Dining",
+  "subcategory": "Dining Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.59,
+   "depth": 0.75,
+   "height": 1.46
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Brass",
+  "colors": [
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,450",
+  "image": "/products/kadhimiya-chandelier.jpg",
+  "source": "Clidor · HC-DINI-DINI-003"
+ },
+ {
+  "id": "sennar-chandelier",
+  "name": "Sennar Chandelier",
+  "nameAr": "ثُريا طعام Sennar",
+  "room": "Dining",
+  "subcategory": "Dining Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.62,
+   "depth": 0.59,
+   "height": 1.59
+  },
+  "material": "Antique Brass · Pleated Shade",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,400",
+  "image": "/products/sennar-chandelier.jpg",
+  "source": "Home Center · HC-DINI-DINI-004"
+ },
+ {
+  "id": "sabkha-chandelier",
+  "name": "Sabkha Chandelier",
+  "nameAr": "ثُريا طعام Sabkha",
+  "room": "Dining",
+  "subcategory": "Dining Lighting",
+  "category": "lighting",
+  "primitive": "lighting",
+  "dimensions": {
+   "width": 0.51,
+   "depth": 0.74,
+   "height": 1.32
+  },
+  "material": "Alabaster · Brass",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "gold",
+    "hex": "#b89968"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/sabkha-chandelier.jpg",
+  "source": "In House · HC-DINI-DINI-005"
+ },
+ {
+  "id": "ahwar-desk",
+  "name": "Ahwar Desk",
+  "nameAr": "مكتب Ahwar",
+  "room": "Office",
+  "subcategory": "Desks",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.31,
+   "depth": 0.75,
+   "height": 0.73
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $1,400",
+  "image": "/products/ahwar-desk.jpg",
+  "source": "Veranda · HC-OFFI-DESK-001"
+ },
+ {
+  "id": "shatt-desk",
+  "name": "Shatt Desk",
+  "nameAr": "مكتب Shatt",
+  "room": "Office",
+  "subcategory": "Desks",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.29,
+   "depth": 0.64,
+   "height": 0.74
+  },
+  "material": "Solid Walnut",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $2,100",
+  "image": "/products/shatt-desk.jpg",
+  "source": "Clidor · HC-OFFI-DESK-002"
+ },
+ {
+  "id": "dijla-desk",
+  "name": "Dijla Desk",
+  "nameAr": "مكتب Dijla",
+  "room": "Office",
+  "subcategory": "Desks",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.62,
+   "depth": 0.75,
+   "height": 0.75
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Taupe",
+  "colors": [
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $3,200",
+  "image": "/products/dijla-desk.jpg",
+  "source": "Home Center · HC-OFFI-DESK-003"
+ },
+ {
+  "id": "anbar-desk",
+  "name": "Anbar Desk",
+  "nameAr": "مكتب Anbar",
+  "room": "Office",
+  "subcategory": "Desks",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.49,
+   "depth": 0.78,
+   "height": 0.75
+  },
+  "material": "Solid Walnut",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $2,550",
+  "image": "/products/anbar-desk.jpg",
+  "source": "In House · HC-OFFI-DESK-004"
+ },
+ {
+  "id": "wasit-desk",
+  "name": "Wasit Desk",
+  "nameAr": "مكتب Wasit",
+  "room": "Office",
+  "subcategory": "Desks",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.51,
+   "depth": 0.66,
+   "height": 0.74
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,150",
+  "image": "/products/wasit-desk.jpg",
+  "source": "Veranda · HC-OFFI-DESK-005"
+ },
+ {
+  "id": "maysan-desk",
+  "name": "Maysan Desk",
+  "nameAr": "مكتب Maysan",
+  "room": "Office",
+  "subcategory": "Desks",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.69,
+   "depth": 0.65,
+   "height": 0.75
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $2,000",
+  "image": "/products/maysan-desk.jpg",
+  "source": "Clidor · HC-OFFI-DESK-006"
+ },
+ {
+  "id": "kirkuk-office-chair",
+  "name": "Kirkuk Office Chair",
+  "nameAr": "كرسي مكتب Kirkuk",
+  "room": "Office",
+  "subcategory": "Office Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.65,
+   "depth": 0.63,
+   "height": 1.02
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,750",
+  "image": "/products/kirkuk-office-chair.jpg",
+  "source": "Home Center · HC-OFFI-OFFI-001"
+ },
+ {
+  "id": "erbil-office-chair",
+  "name": "Erbil Office Chair",
+  "nameAr": "كرسي مكتب Erbil",
+  "room": "Office",
+  "subcategory": "Office Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.69,
+   "depth": 0.61,
+   "height": 1.08
+  },
+  "material": "Chenille · Brass Feet",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $1,950",
+  "image": "/products/erbil-office-chair.jpg",
+  "source": "In House · HC-OFFI-OFFI-002"
+ },
+ {
+  "id": "duhok-office-chair",
+  "name": "Duhok Office Chair",
+  "nameAr": "كرسي مكتب Duhok",
+  "room": "Office",
+  "subcategory": "Office Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.65,
+   "depth": 0.67,
+   "height": 1.07
+  },
+  "material": "Top-Grain Leather · Steel Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/duhok-office-chair.jpg",
+  "source": "Veranda · HC-OFFI-OFFI-003"
+ },
+ {
+  "id": "halabja-office-chair",
+  "name": "Halabja Office Chair",
+  "nameAr": "كرسي مكتب Halabja",
+  "room": "Office",
+  "subcategory": "Office Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.62,
+   "depth": 0.63,
+   "height": 1.01
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Ivory",
+  "colors": [
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/halabja-office-chair.jpg",
+  "source": "Clidor · HC-OFFI-OFFI-004"
+ },
+ {
+  "id": "amara-office-chair",
+  "name": "Amara Office Chair",
+  "nameAr": "كرسي مكتب Amara",
+  "room": "Office",
+  "subcategory": "Office Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.6,
+   "depth": 0.68,
+   "height": 1.11
+  },
+  "material": "Belgian Bouclé · Solid Beech",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $900",
+  "image": "/products/amara-office-chair.jpg",
+  "source": "Home Center · HC-OFFI-OFFI-005"
+ },
+ {
+  "id": "kufa-office-chair",
+  "name": "Kufa Office Chair",
+  "nameAr": "كرسي مكتب Kufa",
+  "room": "Office",
+  "subcategory": "Office Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.68,
+   "depth": 0.62,
+   "height": 1.11
+  },
+  "material": "Brushed Cotton Weave · Oak Frame",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "ivory",
+    "hex": "#ece2d3"
+   }
+  ],
+  "price": "from $800",
+  "image": "/products/kufa-office-chair.jpg",
+  "source": "In House · HC-OFFI-OFFI-006"
+ },
+ {
+  "id": "hilla-shelving-unit",
+  "name": "Hilla Shelving Unit",
+  "nameAr": "رفوف Hilla",
+  "room": "Office",
+  "subcategory": "Shelving",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.34,
+   "depth": 0.36,
+   "height": 1.95
+  },
+  "material": "Oak Veneer · Brass Pulls",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $2,450",
+  "image": "/products/hilla-shelving-unit.jpg",
+  "source": "Veranda · HC-OFFI-SHEL-001"
+ },
+ {
+  "id": "ramadi-shelving-unit",
+  "name": "Ramadi Shelving Unit",
+  "nameAr": "رفوف Ramadi",
+  "room": "Office",
+  "subcategory": "Shelving",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.01,
+   "depth": 0.35,
+   "height": 2.12
+  },
+  "material": "Ashwood · Woven Cane",
+  "color": "Natural Oak",
+  "colors": [
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $2,550",
+  "image": "/products/ramadi-shelving-unit.jpg",
+  "source": "Clidor · HC-OFFI-SHEL-002"
+ },
+ {
+  "id": "tikrit-shelving-unit",
+  "name": "Tikrit Shelving Unit",
+  "nameAr": "رفوف Tikrit",
+  "room": "Office",
+  "subcategory": "Shelving",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.09,
+   "depth": 0.4,
+   "height": 2.1
+  },
+  "material": "Solid Walnut",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $2,700",
+  "image": "/products/tikrit-shelving-unit.jpg",
+  "source": "Home Center · HC-OFFI-SHEL-003"
+ },
+ {
+  "id": "baquba-shelving-unit",
+  "name": "Baquba Shelving Unit",
+  "nameAr": "رفوف Baquba",
+  "room": "Office",
+  "subcategory": "Shelving",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.09,
+   "depth": 0.41,
+   "height": 2.01
+  },
+  "material": "Solid Walnut",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/baquba-shelving-unit.jpg",
+  "source": "In House · HC-OFFI-SHEL-004"
+ },
+ {
+  "id": "zubair-shelving-unit",
+  "name": "Zubair Shelving Unit",
+  "nameAr": "رفوف Zubair",
+  "room": "Office",
+  "subcategory": "Shelving",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.92,
+   "depth": 0.41,
+   "height": 1.91
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $2,350",
+  "image": "/products/zubair-shelving-unit.jpg",
+  "source": "Veranda · HC-OFFI-SHEL-005"
+ },
+ {
+  "id": "faw-storage-cabinet",
+  "name": "Faw Storage Cabinet",
+  "nameAr": "خزانة تخزين Faw",
+  "room": "Office",
+  "subcategory": "Storage Cabinets",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.18,
+   "depth": 0.5,
+   "height": 1.2
+  },
+  "material": "Walnut Veneer · Powder-Coated Steel",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   }
+  ],
+  "price": "from $2,400",
+  "image": "/products/faw-storage-cabinet.jpg",
+  "source": "Clidor · HC-OFFI-STOR-001"
+ },
+ {
+  "id": "rumaila-storage-cabinet",
+  "name": "Rumaila Storage Cabinet",
+  "nameAr": "خزانة تخزين Rumaila",
+  "room": "Office",
+  "subcategory": "Storage Cabinets",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.88,
+   "depth": 0.47,
+   "height": 1.43
+  },
+  "material": "Solid Walnut",
+  "color": "Espresso",
+  "colors": [
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $2,100",
+  "image": "/products/rumaila-storage-cabinet.jpg",
+  "source": "Home Center · HC-OFFI-STOR-002"
+ },
+ {
+  "id": "borsippa-storage-cabinet",
+  "name": "Borsippa Storage Cabinet",
+  "nameAr": "خزانة تخزين Borsippa",
+  "room": "Office",
+  "subcategory": "Storage Cabinets",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.91,
+   "depth": 0.43,
+   "height": 1.15
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $1,800",
+  "image": "/products/borsippa-storage-cabinet.jpg",
+  "source": "In House · HC-OFFI-STOR-003"
+ },
+ {
+  "id": "lagash-storage-cabinet",
+  "name": "Lagash Storage Cabinet",
+  "nameAr": "خزانة تخزين Lagash",
+  "room": "Office",
+  "subcategory": "Storage Cabinets",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 0.99,
+   "depth": 0.48,
+   "height": 1.47
+  },
+  "material": "White Oak · Matte Lacquer",
+  "color": "Walnut",
+  "colors": [
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   },
+   {
+    "id": "oak",
+    "hex": "#b8a07e"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/lagash-storage-cabinet.jpg",
+  "source": "Veranda · HC-OFFI-STOR-004"
+ },
+ {
+  "id": "nippur-storage-cabinet",
+  "name": "Nippur Storage Cabinet",
+  "nameAr": "خزانة تخزين Nippur",
+  "room": "Office",
+  "subcategory": "Storage Cabinets",
+  "category": "cabinet",
+  "primitive": "cabinet",
+  "dimensions": {
+   "width": 1.02,
+   "depth": 0.45,
+   "height": 1.28
+  },
+  "material": "Solid Oak · Open Grain",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "espresso",
+    "hex": "#3a2c20"
+   },
+   {
+    "id": "taupe",
+    "hex": "#a89b8c"
+   }
+  ],
+  "price": "from $2,400",
+  "image": "/products/nippur-storage-cabinet.jpg",
+  "source": "Clidor · HC-OFFI-STOR-005"
+ },
+ {
+  "id": "eridu-task-lamp",
+  "name": "Eridu Task Lamp",
+  "nameAr": "مصباح مكتب Eridu",
+  "room": "Office",
+  "subcategory": "Office Lighting",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.35,
+   "depth": 0.39,
+   "height": 0.64
+  },
+  "material": "Antique Brass · Pleated Shade",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $600",
+  "image": "/products/eridu-task-lamp.jpg",
+  "source": "Home Center · HC-OFFI-OFFI-001"
+ },
+ {
+  "id": "kish-task-lamp",
+  "name": "Kish Task Lamp",
+  "nameAr": "مصباح مكتب Kish",
+  "room": "Office",
+  "subcategory": "Office Lighting",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.37,
+   "depth": 0.35,
+   "height": 0.59
+  },
+  "material": "Brushed Brass · Linen Shade",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $600",
+  "image": "/products/kish-task-lamp.jpg",
+  "source": "In House · HC-OFFI-OFFI-002"
+ },
+ {
+  "id": "larsa-task-lamp",
+  "name": "Larsa Task Lamp",
+  "nameAr": "مصباح مكتب Larsa",
+  "room": "Office",
+  "subcategory": "Office Lighting",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.38,
+   "depth": 0.31,
+   "height": 0.53
+  },
+  "material": "Brushed Brass · Linen Shade",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $450",
+  "image": "/products/larsa-task-lamp.jpg",
+  "source": "Veranda · HC-OFFI-OFFI-003"
+ },
+ {
+  "id": "mari-task-lamp",
+  "name": "Mari Task Lamp",
+  "nameAr": "مصباح مكتب Mari",
+  "room": "Office",
+  "subcategory": "Office Lighting",
+  "category": "lighting",
+  "primitive": "table-lamp",
+  "dimensions": {
+   "width": 0.33,
+   "depth": 0.35,
+   "height": 0.59
+  },
+  "material": "Blackened Steel · Opal Glass",
+  "color": "Slate",
+  "colors": [
+   {
+    "id": "slate",
+    "hex": "#5d6166"
+   },
+   {
+    "id": "walnut",
+    "hex": "#5a4030"
+   }
+  ],
+  "price": "from $800",
+  "image": "/products/mari-task-lamp.jpg",
+  "source": "Clidor · HC-OFFI-OFFI-004"
+ },
+ {
+  "id": "nuzi-outdoor-sofa",
+  "name": "Nuzi Outdoor Sofa",
+  "nameAr": "كنبة خارجية Nuzi",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.51,
+   "depth": 0.93,
+   "height": 0.79
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $5,900",
+  "image": "/products/nuzi-outdoor-sofa.jpg",
+  "source": "Home Center · HC-OUTD-OUTD-001"
+ },
+ {
+  "id": "sippar-outdoor-sofa",
+  "name": "Sippar Outdoor Sofa",
+  "nameAr": "كنبة خارجية Sippar",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.22,
+   "depth": 0.98,
+   "height": 0.78
+  },
+  "material": "Powder-Coated Aluminium · Olefin",
+  "color": "Forest",
+  "colors": [
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,650",
+  "image": "/products/sippar-outdoor-sofa.jpg",
+  "source": "In House · HC-OUTD-OUTD-002"
+ },
+ {
+  "id": "najran-outdoor-sofa",
+  "name": "Najran Outdoor Sofa",
+  "nameAr": "كنبة خارجية Najran",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.33,
+   "depth": 0.99,
+   "height": 0.79
+  },
+  "material": "Solid Teak · Rope Weave",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,150",
+  "image": "/products/najran-outdoor-sofa.jpg",
+  "source": "Veranda · HC-OUTD-OUTD-003"
+ },
+ {
+  "id": "palmyra-outdoor-sofa",
+  "name": "Palmyra Outdoor Sofa",
+  "nameAr": "كنبة خارجية Palmyra",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.48,
+   "depth": 0.99,
+   "height": 0.77
+  },
+  "material": "Powder-Coated Aluminium · Olefin",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $2,750",
+  "image": "/products/palmyra-outdoor-sofa.jpg",
+  "source": "Clidor · HC-OUTD-OUTD-004"
+ },
+ {
+  "id": "petra-outdoor-sofa",
+  "name": "Petra Outdoor Sofa",
+  "nameAr": "كنبة خارجية Petra",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.14,
+   "depth": 0.94,
+   "height": 0.75
+  },
+  "material": "Powder-Coated Aluminium · Olefin",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $4,150",
+  "image": "/products/petra-outdoor-sofa.jpg",
+  "source": "Home Center · HC-OUTD-OUTD-005"
+ },
+ {
+  "id": "byblos-outdoor-sofa",
+  "name": "Byblos Outdoor Sofa",
+  "nameAr": "كنبة خارجية Byblos",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Sofa Sets",
+  "category": "sofa",
+  "primitive": "sofa",
+  "dimensions": {
+   "width": 2.21,
+   "depth": 0.93,
+   "height": 0.83
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $4,250",
+  "image": "/products/byblos-outdoor-sofa.jpg",
+  "source": "In House · HC-OUTD-OUTD-006"
+ },
+ {
+  "id": "tyre-outdoor-dining-set",
+  "name": "Tyre Outdoor Dining Set",
+  "nameAr": "طقم طعام خارجي Tyre",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.34,
+   "depth": 1.07,
+   "height": 0.76
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $3,350",
+  "image": "/products/tyre-outdoor-dining-set.jpg",
+  "source": "Veranda · HC-OUTD-OUTD-001"
+ },
+ {
+  "id": "sidon-outdoor-dining-set",
+  "name": "Sidon Outdoor Dining Set",
+  "nameAr": "طقم طعام خارجي Sidon",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.17,
+   "depth": 1.04,
+   "height": 0.78
+  },
+  "material": "Powder-Coated Aluminium · Olefin",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $4,100",
+  "image": "/products/sidon-outdoor-dining-set.jpg",
+  "source": "Clidor · HC-OUTD-OUTD-002"
+ },
+ {
+  "id": "ugarit-outdoor-dining-set",
+  "name": "Ugarit Outdoor Dining Set",
+  "nameAr": "طقم طعام خارجي Ugarit",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.87,
+   "depth": 1,
+   "height": 0.77
+  },
+  "material": "All-Weather Wicker · Sunbrella",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $4,000",
+  "image": "/products/ugarit-outdoor-dining-set.jpg",
+  "source": "Home Center · HC-OUTD-OUTD-003"
+ },
+ {
+  "id": "ebla-outdoor-dining-set",
+  "name": "Ebla Outdoor Dining Set",
+  "nameAr": "طقم طعام خارجي Ebla",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.33,
+   "depth": 0.97,
+   "height": 0.78
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $5,800",
+  "image": "/products/ebla-outdoor-dining-set.jpg",
+  "source": "In House · HC-OUTD-OUTD-004"
+ },
+ {
+  "id": "akkad-outdoor-dining-set",
+  "name": "Akkad Outdoor Dining Set",
+  "nameAr": "طقم طعام خارجي Akkad",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Dining Sets",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 2.2,
+   "depth": 1.08,
+   "height": 0.78
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $6,000",
+  "image": "/products/akkad-outdoor-dining-set.jpg",
+  "source": "Veranda · HC-OUTD-OUTD-005"
+ },
+ {
+  "id": "aram-swing",
+  "name": "Aram Swing",
+  "nameAr": "أرجوحة Aram",
+  "room": "Outdoor",
+  "subcategory": "Swings",
+  "category": "chair",
+  "primitive": "swing",
+  "dimensions": {
+   "width": 1.4,
+   "depth": 1.11,
+   "height": 1.93
+  },
+  "material": "All-Weather Wicker · Sunbrella",
+  "color": "Forest",
+  "colors": [
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $3,600",
+  "image": "/products/aram-swing.jpg",
+  "source": "Clidor · HC-OUTD-SWIN-001"
+ },
+ {
+  "id": "levant-swing",
+  "name": "Levant Swing",
+  "nameAr": "أرجوحة Levant",
+  "room": "Outdoor",
+  "subcategory": "Swings",
+  "category": "chair",
+  "primitive": "swing",
+  "dimensions": {
+   "width": 1.22,
+   "depth": 1.02,
+   "height": 1.92
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $2,750",
+  "image": "/products/levant-swing.jpg",
+  "source": "Home Center · HC-OUTD-SWIN-002"
+ },
+ {
+  "id": "cyrus-swing",
+  "name": "Cyrus Swing",
+  "nameAr": "أرجوحة Cyrus",
+  "room": "Outdoor",
+  "subcategory": "Swings",
+  "category": "chair",
+  "primitive": "swing",
+  "dimensions": {
+   "width": 1.28,
+   "depth": 1.15,
+   "height": 1.82
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $2,650",
+  "image": "/products/cyrus-swing.jpg",
+  "source": "In House · HC-OUTD-SWIN-003"
+ },
+ {
+  "id": "darius-swing",
+  "name": "Darius Swing",
+  "nameAr": "أرجوحة Darius",
+  "room": "Outdoor",
+  "subcategory": "Swings",
+  "category": "chair",
+  "primitive": "swing",
+  "dimensions": {
+   "width": 1.42,
+   "depth": 1.06,
+   "height": 1.9
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $2,550",
+  "image": "/products/darius-swing.jpg",
+  "source": "Veranda · HC-OUTD-SWIN-004"
+ },
+ {
+  "id": "ishtar-parasol",
+  "name": "Ishtar Parasol",
+  "nameAr": "مظلة Ishtar",
+  "room": "Outdoor",
+  "subcategory": "Umbrellas",
+  "category": "decor",
+  "primitive": "umbrella",
+  "dimensions": {
+   "width": 2.99,
+   "depth": 3.23,
+   "height": 2.56
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Forest",
+  "colors": [
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $750",
+  "image": "/products/ishtar-parasol.jpg",
+  "source": "Clidor · HC-OUTD-UMBR-001"
+ },
+ {
+  "id": "tigris-parasol",
+  "name": "Tigris Parasol",
+  "nameAr": "مظلة Tigris",
+  "room": "Outdoor",
+  "subcategory": "Umbrellas",
+  "category": "decor",
+  "primitive": "umbrella",
+  "dimensions": {
+   "width": 2.8,
+   "depth": 2.94,
+   "height": 2.7
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Stone",
+  "colors": [
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $1,100",
+  "image": "/products/tigris-parasol.jpg",
+  "source": "Home Center · HC-OUTD-UMBR-002"
+ },
+ {
+  "id": "euphrates-parasol",
+  "name": "Euphrates Parasol",
+  "nameAr": "مظلة Euphrates",
+  "room": "Outdoor",
+  "subcategory": "Umbrellas",
+  "category": "decor",
+  "primitive": "umbrella",
+  "dimensions": {
+   "width": 2.67,
+   "depth": 2.77,
+   "height": 2.58
+  },
+  "material": "Solid Teak · Rope Weave",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $2,350",
+  "image": "/products/euphrates-parasol.jpg",
+  "source": "In House · HC-OUTD-UMBR-003"
+ },
+ {
+  "id": "babylon-parasol",
+  "name": "Babylon Parasol",
+  "nameAr": "مظلة Babylon",
+  "room": "Outdoor",
+  "subcategory": "Umbrellas",
+  "category": "decor",
+  "primitive": "umbrella",
+  "dimensions": {
+   "width": 3.16,
+   "depth": 2.67,
+   "height": 2.72
+  },
+  "material": "All-Weather Wicker · Sunbrella",
+  "color": "Forest",
+  "colors": [
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $1,500",
+  "image": "/products/babylon-parasol.jpg",
+  "source": "Veranda · HC-OUTD-UMBR-004"
+ },
+ {
+  "id": "nineveh-outdoor-chair",
+  "name": "Nineveh Outdoor Chair",
+  "nameAr": "كرسي خارجي Nineveh",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.77,
+   "depth": 0.7,
+   "height": 0.87
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $1,050",
+  "image": "/products/nineveh-outdoor-chair.jpg",
+  "source": "Clidor · HC-OUTD-OUTD-001"
+ },
+ {
+  "id": "uruk-outdoor-chair",
+  "name": "Uruk Outdoor Chair",
+  "nameAr": "كرسي خارجي Uruk",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.7,
+   "depth": 0.69,
+   "height": 0.85
+  },
+  "material": "Solid Teak · Rope Weave",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   }
+  ],
+  "price": "from $850",
+  "image": "/products/uruk-outdoor-chair.jpg",
+  "source": "Home Center · HC-OUTD-OUTD-002"
+ },
+ {
+  "id": "sumer-outdoor-chair",
+  "name": "Sumer Outdoor Chair",
+  "nameAr": "كرسي خارجي Sumer",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.72,
+   "depth": 0.78,
+   "height": 0.84
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $850",
+  "image": "/products/sumer-outdoor-chair.jpg",
+  "source": "In House · HC-OUTD-OUTD-003"
+ },
+ {
+  "id": "assur-outdoor-chair",
+  "name": "Assur Outdoor Chair",
+  "nameAr": "كرسي خارجي Assur",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.69,
+   "depth": 0.69,
+   "height": 0.83
+  },
+  "material": "All-Weather Wicker · Sunbrella",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $700",
+  "image": "/products/assur-outdoor-chair.jpg",
+  "source": "Veranda · HC-OUTD-OUTD-004"
+ },
+ {
+  "id": "mosul-outdoor-chair",
+  "name": "Mosul Outdoor Chair",
+  "nameAr": "كرسي خارجي Mosul",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.63,
+   "depth": 0.72,
+   "height": 0.89
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,400",
+  "image": "/products/mosul-outdoor-chair.jpg",
+  "source": "Clidor · HC-OUTD-OUTD-005"
+ },
+ {
+  "id": "basra-outdoor-chair",
+  "name": "Basra Outdoor Chair",
+  "nameAr": "كرسي خارجي Basra",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Chairs",
+  "category": "chair",
+  "primitive": "chair",
+  "dimensions": {
+   "width": 0.64,
+   "depth": 0.8,
+   "height": 0.84
+  },
+  "material": "Solid Teak · Rope Weave",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $1,300",
+  "image": "/products/basra-outdoor-chair.jpg",
+  "source": "Home Center · HC-OUTD-OUTD-006"
+ },
+ {
+  "id": "najaf-outdoor-table",
+  "name": "Najaf Outdoor Table",
+  "nameAr": "طاولة خارجية Najaf",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.18,
+   "depth": 0.76,
+   "height": 0.46
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $600",
+  "image": "/products/najaf-outdoor-table.jpg",
+  "source": "In House · HC-OUTD-OUTD-001"
+ },
+ {
+  "id": "karbala-outdoor-table",
+  "name": "Karbala Outdoor Table",
+  "nameAr": "طاولة خارجية Karbala",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.35,
+   "depth": 0.95,
+   "height": 0.64
+  },
+  "material": "Powder-Coated Aluminium · Olefin",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   }
+  ],
+  "price": "from $1,750",
+  "image": "/products/karbala-outdoor-table.jpg",
+  "source": "Veranda · HC-OUTD-OUTD-002"
+ },
+ {
+  "id": "samarra-outdoor-table",
+  "name": "Samarra Outdoor Table",
+  "nameAr": "طاولة خارجية Samarra",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.96,
+   "depth": 0.98,
+   "height": 0.58
+  },
+  "material": "Solid Teak · Rope Weave",
+  "color": "Charcoal",
+  "colors": [
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   },
+   {
+    "id": "stone",
+    "hex": "#8b7e6e"
+   }
+  ],
+  "price": "from $1,600",
+  "image": "/products/samarra-outdoor-table.jpg",
+  "source": "Clidor · HC-OUTD-OUTD-003"
+ },
+ {
+  "id": "hatra-outdoor-table",
+  "name": "Hatra Outdoor Table",
+  "nameAr": "طاولة خارجية Hatra",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 1.37,
+   "depth": 0.92,
+   "height": 0.57
+  },
+  "material": "All-Weather Wicker · Sunbrella",
+  "color": "Greige",
+  "colors": [
+   {
+    "id": "greige",
+    "hex": "#c5b9ab"
+   },
+   {
+    "id": "charcoal",
+    "hex": "#2a241e"
+   }
+  ],
+  "price": "from $1,900",
+  "image": "/products/hatra-outdoor-table.jpg",
+  "source": "Home Center · HC-OUTD-OUTD-004"
+ },
+ {
+  "id": "ctesiphon-outdoor-table",
+  "name": "Ctesiphon Outdoor Table",
+  "nameAr": "طاولة خارجية Ctesiphon",
+  "room": "Outdoor",
+  "subcategory": "Outdoor Tables",
+  "category": "table",
+  "primitive": "table",
+  "dimensions": {
+   "width": 0.78,
+   "depth": 0.88,
+   "height": 0.69
+  },
+  "material": "Galvanised Steel · Teak",
+  "color": "Sage",
+  "colors": [
+   {
+    "id": "sage",
+    "hex": "#8a9482"
+   },
+   {
+    "id": "forest",
+    "hex": "#3c4a3a"
+   }
+  ],
+  "price": "from $2,200",
+  "image": "/products/ctesiphon-outdoor-table.jpg",
+  "source": "In House · HC-OUTD-OUTD-005"
+ }
+]
